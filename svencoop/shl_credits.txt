@@ -1,0 +1,67 @@
+Sweet Half-Life conversion to sven coop by kmkz. v3.6.1
+
+1. description
+2. Important Notes 
+3. Changes made from the original mod
+4. Known issues
+5. bug-reports
+6. Download site
+7. Supported external plugins and scripts
+8. Credits
+
+-------------------------------------------------------------------------------------
+ 
+1. description
+This is a partial port/conversion of Sweet Half-Life (Half-Life mod) to sven coop. I 
+did this to add more content to my server and later i decided to release it to he 
+public, even if it lacked a lot of content and had its problems. Since then i was 
+updating improving it and adding more of the content.
+
+-------------------------------------------------------------------------------------
+
+2. Important Notes 
+Check shl_routes.txt for information about the paths you can take. 
+
+-------------------------------------------------------------------------------------
+
+3. Changes made from the original mod
+Custom monster are not included yet. I may add them in the future. Instead they were
+replaced with SC monsters.
+
+-------------------------------------------------------------------------------------
+
+4. Known issues
+(empty)
+
+-------------------------------------------------------------------------------------
+
+5. Bug Reporting
+
+It would help me if you find a problem and you report it to me but please check you
+are reporting a REAL problem. 
+Also, consider that sometimes bugs are caused by plugins active in the server host. 
+
+------------------------------------------------------------------------------------
+
+6. Download site
+
+https://github.com/kmkz272/
+https://gamebanana.com/mods/498959
+
+------------------------------------------------------------------------------------
+
+7. Supported external plugins and scripts
+
+I do not support survival mode, i am not interested. Over the years there have been 
+many signs from the devs that they are not willing to give proper maintenance to this feature. 
+
+------------------------------------------------------------------------------------
+
+8. Credits 
+
+- Sweet Half-Life 1.0 (half-life mod) by Marc Ellis team/Koumei Satou. (Check shl_original_mod_readme for more 
+details.) 
+- Port to Sven Co-op by kmkz.
+- Custom npc models: Pierre/WAR-chorius!.
+- Thanks to anyone who helped me testing this on my server and people who gave me 
+valuable feedback.
