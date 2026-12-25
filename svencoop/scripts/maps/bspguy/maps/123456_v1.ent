@@ -1,0 +1,3870 @@
+{
+"wad" "halflife.wad;decals.wad;"
+"mapversion" "220"
+"skyname" "desert"
+"mapversion#1" "220"
+"sentence_file" "sound/sentence.txt"
+"MaxRange" "4096"
+"sounds" "1"
+"classname" "worldspawn"
+"classname#1" "worldspawn"
+}
+{
+"model" "*100"
+"targetname" "out_door2"
+"lip" "32"
+"wait" "-1"
+"speed" "100"
+"angles" "-90 0 0"
+"rendercolor" "0 0 0"
+"spawnflags" "512"
+"classname" "func_door"
+"$s_bspguy_map_source" "1"
+}
+{
+"model" "*101"
+"explodemagnitude" "5"
+"spawnobject" "21"
+"health" "1"
+"renderamt" "55"
+"rendermode" "2"
+"rendercolor" "0 0 0"
+"classname" "func_breakable"
+"$s_bspguy_map_source" "1"
+}
+{
+"model" "*102"
+"rendermode" "4"
+"renderamt" "255"
+"rendercolor" "0 0 0"
+"classname" "func_wall"
+"$s_bspguy_map_source" "1"
+}
+{
+"model" "*103"
+"angles" "0 0 0"
+"target" "watter_mm"
+"wait" "-1"
+"speed" "5"
+"rendercolor" "0 0 0"
+"spawnflags" "1"
+"classname" "func_button"
+"$s_bspguy_map_source" "1"
+}
+{
+"model" "*104"
+"dmg" "999"
+"targetname" "watter_mm1"
+"wait" "-1"
+"stopsnd" "4"
+"speed" "100"
+"angles" "90 0 0"
+"rendercolor" "0 0 0"
+"classname" "func_door"
+"$s_bspguy_map_source" "1"
+}
+{
+"model" "*105"
+"WaveHeight" "3.2"
+"skin" "-3"
+"lip" "5"
+"wait" "-1"
+"speed" "100"
+"angles" "90 0 0"
+"targetname" "watter_mm2"
+"rendercolor" "0 0 0"
+"classname" "func_water"
+"$s_bspguy_map_source" "1"
+}
+{
+"origin" "-1728 -1536 -1088"
+"normal_light" "6"
+"blue_light" "5"
+"Jepp_land1" "19"
+"Jepp_land" "18"
+"watter_mm4" "13"
+"watter_mm3" "12"
+"watter_mm2" "6"
+"watter_mm1" "4"
+"targetname" "watter_mm"
+"classname" "multi_manager"
+"$s_bspguy_map_source" "1"
+}
+{
+"model" "*106"
+"target" "out_door2"
+"targetname" "out_door"
+"lip" "6"
+"wait" "-1"
+"speed" "100"
+"angles" "0 270 0"
+"rendercolor" "0 0 0"
+"classname" "func_door"
+"$s_bspguy_map_source" "1"
+}
+{
+"model" "*107"
+"rendercolor" "0 0 0"
+"classname" "func_wall"
+"$s_bspguy_map_source" "1"
+}
+{
+"model" "*108"
+"rendercolor" "0 0 0"
+"classname" "func_wall"
+"$s_bspguy_map_source" "1"
+}
+{
+"model" "*109"
+"rendercolor" "0 0 0"
+"classname" "func_wall"
+"$s_bspguy_map_source" "1"
+}
+{
+"model" "*110"
+"rendercolor" "0 0 0"
+"classname" "func_wall"
+"$s_bspguy_map_source" "1"
+}
+{
+"model" "*111"
+"rendercolor" "0 0 0"
+"classname" "func_wall"
+"$s_bspguy_map_source" "1"
+}
+{
+"model" "*112"
+"rendercolor" "0 0 0"
+"classname" "func_wall"
+"$s_bspguy_map_source" "1"
+}
+{
+"model" "*113"
+"target" "out_door"
+"angles" "0 0 0"
+"rendercolor" "0 0 0"
+"wait" "-1"
+"sounds" "9"
+"speed" "5"
+"spawnflags" "1"
+"classname" "func_button"
+"$s_bspguy_map_source" "1"
+}
+{
+"model" "*114"
+"target" "start_monsters"
+"classname" "trigger_once"
+"$s_bspguy_map_source" "1"
+}
+{
+"origin" "-2304 -1088 -704"
+"angles" "0 0 0"
+"m_imaxlivechildren" "1"
+"delay" "5"
+"monstercount" "1"
+"targetname" "start_monsters"
+"monstertype" "monster_headcrab"
+"classname" "monstermaker"
+"$s_bspguy_map_source" "1"
+}
+{
+"origin" "-2048 -1024 -736"
+"angles" "0 0 0"
+"m_imaxlivechildren" "1"
+"delay" "5"
+"monstercount" "1"
+"targetname" "start_monsters"
+"monstertype" "monster_alien_grunt"
+"classname" "monstermaker"
+"$s_bspguy_map_source" "1"
+}
+{
+"model" "*115"
+"wait" "4"
+"speed" "100"
+"angles" "0 0 0"
+"rendercolor" "0 0 0"
+"classname" "func_door"
+"$s_bspguy_map_source" "1"
+}
+{
+"model" "*116"
+"targetname" "watter_mm3"
+"spawnobject" "5"
+"material" "2"
+"health" "1"
+"rendercolor" "0 0 0"
+"spawnflags" "1"
+"classname" "func_breakable"
+"$s_bspguy_map_source" "1"
+}
+{
+"origin" "-2784 -1568 -1920"
+"angles" "0 0 0"
+"classname" "weapon_snark"
+"$s_bspguy_map_source" "1"
+}
+{
+"origin" "-2720 -1568 -1920"
+"angles" "0 0 0"
+"classname" "weapon_snark"
+"$s_bspguy_map_source" "1"
+}
+{
+"origin" "-2656 -1568 -1920"
+"angles" "0 0 0"
+"classname" "weapon_tripmine"
+"$s_bspguy_map_source" "1"
+}
+{
+"origin" "-2592 -1568 -1920"
+"angles" "0 0 0"
+"classname" "weapon_tripmine"
+"$s_bspguy_map_source" "1"
+}
+{
+"origin" "-2656 -1504 -1920"
+"angles" "0 0 0"
+"classname" "weapon_handgrenade"
+"$s_bspguy_map_source" "1"
+}
+{
+"origin" "-2592 -1504 -1920"
+"angles" "0 0 0"
+"classname" "weapon_handgrenade"
+"$s_bspguy_map_source" "1"
+}
+{
+"origin" "-2592 -1440 -1920"
+"angles" "0 0 0"
+"classname" "weapon_satchel"
+"$s_bspguy_map_source" "1"
+}
+{
+"origin" "-2656 -1440 -1920"
+"angles" "0 0 0"
+"classname" "weapon_satchel"
+"$s_bspguy_map_source" "1"
+}
+{
+"model" "*117"
+"target" "monster_carpark_down"
+"classname" "trigger_once"
+"$s_bspguy_map_source" "1"
+}
+{
+"origin" "-3328 -1792 -1792"
+"angles" "0 0 0"
+"m_imaxlivechildren" "1"
+"delay" "5"
+"monstercount" "1"
+"targetname" "monster_carpark_down"
+"monstertype" "monster_gargantua"
+"spawnflags" "8"
+"classname" "monstermaker"
+"$s_bspguy_map_source" "1"
+}
+{
+"model" "*118"
+"skin" "-1"
+"renderamt" "255"
+"rendermode" "4"
+"rendercolor" "0 0 0"
+"classname" "func_illusionary"
+"$s_bspguy_map_source" "1"
+}
+{
+"origin" "-2816 -896 -2304"
+"netname" "Monster"
+"angles" "0 0 0"
+"rendercolor" "0 0 0"
+"spawnflags" "7"
+"classname" "monster_ichthyosaur"
+"$s_bspguy_map_source" "1"
+}
+{
+"origin" "-2688 -1024 -2304"
+"netname" "Monster"
+"angles" "0 0 0"
+"rendercolor" "0 0 0"
+"spawnflags" "7"
+"classname" "monster_ichthyosaur"
+"$s_bspguy_map_source" "1"
+}
+{
+"origin" "-2944 -768 -2304"
+"netname" "Monster"
+"angles" "0 0 0"
+"rendercolor" "0 0 0"
+"spawnflags" "7"
+"classname" "monster_ichthyosaur"
+"$s_bspguy_map_source" "1"
+}
+{
+"model" "*119"
+"renderamt" "255"
+"rendermode" "4"
+"speed" "200"
+"height" "-576"
+"volume" "0.85"
+"movesnd" "3"
+"rendercolor" "0 0 0"
+"classname" "func_plat"
+"$s_bspguy_map_source" "1"
+"spawnflags" "1"
+"targetname" "plat_0"
+"fireonclosed" "plat_0_top"
+"origin" "0 0 -576"
+"dmg" "9999"
+}
+{
+"model" "*120"
+"skin" "-1"
+"renderamt" "255"
+"rendermode" "4"
+"rendercolor" "0 0 0"
+"classname" "func_illusionary"
+"$s_bspguy_map_source" "1"
+}
+{
+"model" "*121"
+"classname" "func_ladder"
+"$s_bspguy_map_source" "1"
+}
+{
+"model" "*122"
+"skin" "-1"
+"renderamt" "255"
+"rendermode" "4"
+"rendercolor" "0 0 0"
+"classname" "func_illusionary"
+"$s_bspguy_map_source" "1"
+}
+{
+"model" "*123"
+"classname" "func_ladder"
+"$s_bspguy_map_source" "1"
+}
+{
+"model" "*124"
+"spawnobject" "7"
+"material" "1"
+"health" "159"
+"rendercolor" "0 0 0"
+"classname" "func_breakable"
+"$s_bspguy_map_source" "1"
+}
+{
+"origin" "-2688 -512 -768"
+"angles" "0 0 0"
+"classname" "weapon_rpg"
+"$s_bspguy_map_source" "1"
+}
+{
+"origin" "-2688 -576 -768"
+"angles" "0 0 0"
+"classname" "ammo_rpgclip"
+"$s_bspguy_map_source" "1"
+}
+{
+"origin" "-2720 -576 -768"
+"angles" "0 0 0"
+"classname" "ammo_rpgclip"
+"$s_bspguy_map_source" "1"
+}
+{
+"origin" "-2656 -576 -768"
+"angles" "0 0 0"
+"classname" "ammo_rpgclip"
+"$s_bspguy_map_source" "1"
+}
+{
+"origin" "-2720 -512 -768"
+"angles" "0 0 0"
+"classname" "ammo_rpgclip"
+"$s_bspguy_map_source" "1"
+}
+{
+"origin" "-2656 -512 -768"
+"angles" "0 0 0"
+"classname" "ammo_rpgclip"
+"$s_bspguy_map_source" "1"
+}
+{
+"model" "*125"
+"rendercolor" "0 0 0"
+"classname" "func_wall"
+"$s_bspguy_map_source" "1"
+}
+{
+"model" "*126"
+"rendercolor" "0 0 0"
+"classname" "func_wall"
+"$s_bspguy_map_source" "1"
+}
+{
+"model" "*127"
+"rendercolor" "0 0 0"
+"classname" "func_wall"
+"$s_bspguy_map_source" "1"
+}
+{
+"origin" "-2112 -1376 -1152"
+"angles" "0 0 0"
+"m_imaxlivechildren" "1"
+"delay" "5"
+"monstercount" "1"
+"targetname" "Jepp_land"
+"monstertype" "monster_alien_slave"
+"spawnflags" "8"
+"classname" "monstermaker"
+"$s_bspguy_map_source" "1"
+}
+{
+"origin" "-2112 -928 -1152"
+"angles" "0 0 0"
+"m_imaxlivechildren" "1"
+"delay" "5"
+"monstercount" "1"
+"targetname" "Jepp_land1"
+"monstertype" "monster_alien_slave"
+"spawnflags" "8"
+"classname" "monstermaker"
+"$s_bspguy_map_source" "1"
+}
+{
+"model" "*128"
+"rendercolor" "0 0 0"
+"classname" "func_recharge"
+"$s_bspguy_map_source" "1"
+}
+{
+"model" "*129"
+"rendercolor" "0 0 0"
+"classname" "func_healthcharger"
+"$s_bspguy_map_source" "1"
+}
+{
+"origin" "-1344 -1152 -720"
+"angles" "0 0 0"
+"classname" "ammo_9mmbox"
+"$s_bspguy_map_source" "1"
+}
+{
+"origin" "-1344 -1152 -760"
+"angles" "0 0 0"
+"classname" "weapon_rpg"
+"$s_bspguy_map_source" "1"
+}
+{
+"origin" "-1408 -1152 -760"
+"angles" "0 0 0"
+"classname" "weapon_crowbar"
+"$s_bspguy_map_source" "1"
+}
+{
+"origin" "-1408 -1152 -720"
+"angles" "0 0 0"
+"classname" "ammo_buckshot"
+"$s_bspguy_map_source" "1"
+}
+{
+"origin" "-1376 -1152 -680"
+"angles" "0 0 0"
+"classname" "weapon_shotgun"
+"$s_bspguy_map_source" "1"
+}
+{
+"style" "32"
+"origin" "-2176 -1536 -1088"
+"_fade" "1.0"
+"targetname" "blue_light"
+"_light" "0 128 255 200"
+"classname" "light"
+"$s_bspguy_map_source" "1"
+}
+{
+"origin" "-2752 -1536 -960"
+"_fade" "1.0"
+"_light" "255 255 128 200"
+"classname" "light"
+"$s_bspguy_map_source" "1"
+}
+{
+"style" "33"
+"origin" "-1856 -1536 -1088"
+"_fade" "1.0"
+"targetname" "normal_light"
+"_light" "255 255 128 200"
+"spawnflags" "1"
+"classname" "light"
+"$s_bspguy_map_source" "1"
+}
+{
+"style" "32"
+"origin" "-1792 -1536 -1088"
+"_fade" "1.0"
+"targetname" "blue_light"
+"_light" "0 128 255 200"
+"classname" "light"
+"$s_bspguy_map_source" "1"
+}
+{
+"style" "33"
+"origin" "-2112 -1536 -1088"
+"_fade" "1.0"
+"targetname" "normal_light"
+"_light" "255 255 128 200"
+"spawnflags" "1"
+"classname" "light"
+"$s_bspguy_map_source" "1"
+}
+{
+"origin" "-4224 -2305 -384"
+"_fade" "1.0"
+"_light" "255 255 128 200"
+"angles" "0 0 0"
+"classname" "light_environment"
+"$s_bspguy_map_source" "1"
+}
+{
+"model" "*130"
+"renderamt" "55"
+"rendermode" "2"
+"rendercolor" "0 0 0"
+"classname" "func_wall"
+"$s_bspguy_map_source" "1"
+}
+{
+"origin" "-2048 -1152 -1760"
+"_fade" "1.0"
+"_light" "255 255 128 98"
+"classname" "light"
+"$s_bspguy_map_source" "1"
+}
+{
+"model" "*131"
+"target" "lift_mm"
+"classname" "trigger_once"
+"$s_bspguy_map_source" "1"
+}
+{
+"origin" "-2176 -576 -1408"
+"Bloter" "1"
+"targetname" "lift_mm"
+"classname" "multi_manager"
+"$s_bspguy_map_source" "1"
+}
+{
+"origin" "-2112 -896 -1472"
+"angles" "0 0 0"
+"m_imaxlivechildren" "1"
+"delay" "1"
+"monstercount" "1"
+"targetname" "Bloter"
+"m_vEndSpriteColor" "159 240 214"
+"m_iEndSpriteAlpha" "255"
+"m_flEndSpriteScale" "1.0"
+"m_flEndSpriteFramerate" "12"
+"m_vStartSpriteColor" "65 209 61"
+"m_iStartSpriteAlpha" "255"
+"m_flStartSpriteScale" "1.0"
+"m_flStartSpriteFramerate" "12"
+"m_vLightColor" "39 209 137"
+"m_flLightRadius" "160"
+"m_vBeamColor" "217 226 146"
+"m_iBeamCount" "8"
+"m_iBeamAlpha" "128"
+"m_flBeamRadius" "255"
+"monstertype" "monster_zombie"
+"spawnflags" "8"
+"classname" "monstermaker"
+"$s_bspguy_map_source" "1"
+}
+{
+"origin" "-1920 -896 -1472"
+"angles" "0 0 0"
+"m_imaxlivechildren" "1"
+"delay" "1"
+"monstercount" "1"
+"targetname" "Bloter"
+"m_vEndSpriteColor" "159 240 214"
+"m_iEndSpriteAlpha" "255"
+"m_flEndSpriteScale" "1.0"
+"m_flEndSpriteFramerate" "12"
+"m_vStartSpriteColor" "65 209 61"
+"m_iStartSpriteAlpha" "255"
+"m_flStartSpriteScale" "1.0"
+"m_flStartSpriteFramerate" "12"
+"m_vLightColor" "39 209 137"
+"m_flLightRadius" "160"
+"m_vBeamColor" "217 226 146"
+"m_iBeamCount" "8"
+"m_iBeamAlpha" "128"
+"m_flBeamRadius" "255"
+"monstertype" "monster_zombie"
+"spawnflags" "8"
+"classname" "monstermaker"
+"$s_bspguy_map_source" "1"
+}
+{
+"origin" "-1975 -337 -896"
+"netname" "Monster"
+"angles" "0 0 0"
+"rendercolor" "0 0 0"
+"classname" "monster_sentry"
+"$s_bspguy_map_source" "1"
+}
+{
+"origin" "-1895 -370 -896"
+"netname" "Monster"
+"angles" "0 0 0"
+"rendercolor" "0 0 0"
+"classname" "monster_sentry"
+"$s_bspguy_map_source" "1"
+}
+{
+"origin" "-1806 -129 -864"
+"weapons" "1"
+"netname" "Monster"
+"angles" "0 0 0"
+"rendercolor" "0 0 0"
+"spawnflags" "2"
+"classname" "monster_human_grunt"
+"$s_bspguy_map_source" "1"
+}
+{
+"origin" "-1871 -128 -864"
+"weapons" "1"
+"netname" "Monster"
+"angles" "0 0 0"
+"rendercolor" "0 0 0"
+"spawnflags" "7"
+"classname" "monster_human_grunt"
+"$s_bspguy_map_source" "1"
+}
+{
+"origin" "-1784 -216 -864"
+"weapons" "1"
+"netname" "Monster"
+"angles" "0 0 0"
+"rendercolor" "0 0 0"
+"spawnflags" "2"
+"classname" "monster_human_grunt"
+"$s_bspguy_map_source" "1"
+}
+{
+"origin" "-1870 -224 -864"
+"weapons" "1"
+"netname" "Monster"
+"angles" "0 0 0"
+"rendercolor" "0 0 0"
+"spawnflags" "6"
+"classname" "monster_human_grunt"
+"$s_bspguy_map_source" "1"
+}
+{
+"origin" "-1775 -287 -864"
+"weapons" "1"
+"netname" "Monster"
+"angles" "0 0 0"
+"rendercolor" "0 0 0"
+"spawnflags" "2"
+"classname" "monster_human_grunt"
+"$s_bspguy_map_source" "1"
+}
+{
+"origin" "-2209 -384 -863"
+"weapons" "1"
+"netname" "Monster"
+"angles" "0 0 0"
+"rendercolor" "0 0 0"
+"spawnflags" "2"
+"classname" "monster_human_grunt"
+"$s_bspguy_map_source" "1"
+}
+{
+"origin" "-2656 -384 -608"
+"weapons" "1"
+"netname" "Monster"
+"angles" "0 0 0"
+"rendercolor" "0 0 0"
+"spawnflags" "6"
+"classname" "monster_human_grunt"
+"$s_bspguy_map_source" "1"
+}
+{
+"origin" "-3141 -1124 -536"
+"angles" "0 0 0"
+"m_imaxlivechildren" "1"
+"delay" "5"
+"monstercount" "1"
+"targetname" "Alian_controlers"
+"monstertype" "monster_alien_slave"
+"classname" "monstermaker"
+"$s_bspguy_map_source" "1"
+}
+{
+"origin" "-3132 -1594 -536"
+"angles" "0 0 0"
+"m_imaxlivechildren" "1"
+"delay" "5"
+"monstercount" "1"
+"targetname" "Alian_controlers"
+"monstertype" "monster_alien_slave"
+"classname" "monstermaker"
+"$s_bspguy_map_source" "1"
+}
+{
+"origin" "-3112 -1789 -536"
+"angles" "0 0 0"
+"m_imaxlivechildren" "1"
+"delay" "5"
+"monstercount" "1"
+"targetname" "Alian_controlers"
+"monstertype" "monster_alien_slave"
+"classname" "monstermaker"
+"$s_bspguy_map_source" "1"
+}
+{
+"origin" "-3097 -2095 -536"
+"angles" "0 0 0"
+"m_imaxlivechildren" "1"
+"delay" "5"
+"monstercount" "1"
+"targetname" "Alian_controlers"
+"monstertype" "monster_alien_slave"
+"classname" "monstermaker"
+"$s_bspguy_map_source" "1"
+}
+{
+"origin" "-3095 -2166 -536"
+"angles" "0 0 0"
+"m_imaxlivechildren" "1"
+"delay" "5"
+"monstercount" "1"
+"targetname" "Alian_controlers"
+"monstertype" "monster_alien_slave"
+"classname" "monstermaker"
+"$s_bspguy_map_source" "1"
+}
+{
+"model" "*132"
+"target" "Alian_controlers"
+"classname" "trigger_once"
+"$s_bspguy_map_source" "1"
+}
+{
+"model" "*133"
+"angles" "0 0 0"
+"target" "Tran_sit_on_mm"
+"rendercolor" "0 0 0"
+"wait" "-1"
+"sounds" "9"
+"speed" "5"
+"spawnflags" "1"
+"classname" "func_button"
+"$s_bspguy_map_source" "1"
+}
+{
+"origin" "-2928 -2304 -576"
+"angles" "0 0 0"
+"classname" "item_healthkit"
+"$s_bspguy_map_source" "1"
+}
+{
+"origin" "-2928 -2240 -576"
+"angles" "0 0 0"
+"classname" "item_healthkit"
+"$s_bspguy_map_source" "1"
+}
+{
+"origin" "-2928 -2176 -576"
+"angles" "0 0 0"
+"classname" "item_healthkit"
+"$s_bspguy_map_source" "1"
+}
+{
+"origin" "-2928 -2112 -576"
+"angles" "0 0 0"
+"classname" "item_healthkit"
+"$s_bspguy_map_source" "1"
+}
+{
+"origin" "-2992 -2304 -576"
+"angles" "0 0 0"
+"classname" "item_battery"
+"$s_bspguy_map_source" "1"
+}
+{
+"origin" "-2992 -2240 -576"
+"angles" "0 0 0"
+"classname" "item_battery"
+"$s_bspguy_map_source" "1"
+}
+{
+"origin" "-2992 -2176 -576"
+"angles" "0 0 0"
+"classname" "item_battery"
+"$s_bspguy_map_source" "1"
+}
+{
+"origin" "-2992 -2112 -576"
+"angles" "0 0 0"
+"classname" "item_battery"
+"$s_bspguy_map_source" "1"
+}
+{
+"origin" "-2112 -808 -1472"
+"angles" "0 0 0"
+"m_imaxlivechildren" "1"
+"delay" "1"
+"monstercount" "1"
+"targetname" "Bloter"
+"monstertype" "monster_zombie"
+"spawnflags" "8"
+"classname" "monstermaker"
+"$s_bspguy_map_source" "1"
+}
+{
+"model" "*134"
+"targetname" "Tran_sit_on_mm"
+"lip" "3"
+"wait" "-1"
+"movesnd" "1"
+"speed" "100"
+"angles" "90 0 0"
+"rendercolor" "0 0 0"
+"classname" "func_door"
+"$s_bspguy_map_source" "1"
+}
+{
+"model" "*135"
+"lip" "3"
+"wait" "-1"
+"movesnd" "1"
+"speed" "100"
+"targetname" "Tran_sit_on_mm"
+"angles" "-90 0 0"
+"rendercolor" "0 0 0"
+"classname" "func_door"
+"$s_bspguy_map_source" "1"
+}
+{
+"origin" "-2432 -2688 -576"
+"targetname" "1"
+"classname" "info_landmark"
+"$s_bspguy_map_source" "1"
+}
+{
+"origin" "-1408 -1088 -704"
+"message" "Part 1, Office Escape"
+"targetname" "text"
+"channel" "1"
+"fxtime" "0.25"
+"holdtime" "13"
+"fadeout" "0.5"
+"fadein" "1.5"
+"color2" "240 110 0"
+"color" "100 100 100"
+"y" "-1"
+"x" "-1"
+"spawnflags" "1"
+"classname" "game_text"
+"$s_bspguy_map_source" "1"
+}
+{
+"origin" "-3712 -1600 -448"
+"target" "chop2"
+"targetname" "chop1"
+"angles" "0 0 0"
+"classname" "path_corner"
+"$s_bspguy_map_source" "1"
+}
+{
+"origin" "-3264 -2048 -448"
+"target" "chop1"
+"targetname" "chop2"
+"angles" "0 0 0"
+"classname" "path_corner"
+"$s_bspguy_map_source" "1"
+}
+{
+"model" "*136"
+"classname" "func_monsterclip"
+"$s_bspguy_map_source" "1"
+}
+{
+"model" "*137"
+"material" "2"
+"health" "1"
+"renderamt" "255"
+"rendermode" "4"
+"rendercolor" "0 0 0"
+"classname" "func_breakable"
+"$s_bspguy_map_source" "1"
+}
+{
+"model" "*138"
+"angles" "0 0 0"
+"locked_sound" "10"
+"wait" "4"
+"speed" "100"
+"targetname" "nope"
+"rendercolor" "0 0 0"
+"classname" "func_door"
+"$s_bspguy_map_source" "1"
+}
+{
+"model" "*139"
+"angles" "0 0 0"
+"locked_sound" "12"
+"wait" "4"
+"speed" "100"
+"targetname" "nope"
+"rendercolor" "0 0 0"
+"classname" "func_door"
+"$s_bspguy_map_source" "1"
+}
+{
+"origin" "-833 -1023 -704"
+"angles" "0 180 0"
+"classname" "info_player_deathmatch"
+"$s_bspguy_map_source" "1"
+"targetname" "section1_spawns"
+}
+{
+"origin" "-2512 -193 -832"
+"angles" "0 0 0"
+"classname" "item_healthkit"
+"$s_bspguy_map_source" "1"
+}
+{
+"origin" "-2512 -128 -832"
+"angles" "0 0 0"
+"classname" "item_healthkit"
+"$s_bspguy_map_source" "1"
+}
+{
+"model" "*140"
+"rendercolor" "0 0 0"
+"classname" "func_monsterclip"
+"$s_bspguy_map_source" "1"
+}
+{
+"origin" "-832 -1024 -704"
+"targetname" "start_1"
+"classname" "info_landmark"
+"$s_bspguy_map_source" "1"
+}
+{
+"model" "*141"
+"classname" "func_monsterclip"
+"$s_bspguy_map_source" "1"
+}
+{
+"model" "*79"
+"classname" "func_ladder"
+"$s_bspguy_map_source" "2"
+}
+{
+"model" "*80"
+"classname" "func_ladder"
+"$s_bspguy_map_source" "2"
+}
+{
+"model" "*81"
+"explodemagnitude" "3"
+"spawnobject" "7"
+"health" "1"
+"renderamt" "55"
+"rendermode" "2"
+"rendercolor" "0 0 0"
+"classname" "func_breakable"
+"$s_bspguy_map_source" "2"
+}
+{
+"model" "*82"
+"skin" "-1"
+"rendermode" "4"
+"renderamt" "255"
+"rendercolor" "0 0 0"
+"classname" "func_illusionary"
+"$s_bspguy_map_source" "2"
+}
+{
+"model" "*83"
+"skin" "-1"
+"renderamt" "255"
+"rendermode" "4"
+"rendercolor" "0 0 0"
+"classname" "func_illusionary"
+"$s_bspguy_map_source" "2"
+}
+{
+"origin" "3804 -1216 -512"
+"angles" "0 180 0"
+"classname" "info_player_deathmatch"
+"$s_bspguy_map_source" "2"
+"targetname" "section2_spawns"
+}
+{
+"model" "*84"
+"target" "text_4"
+"classname" "trigger_once"
+"$s_bspguy_map_source" "2"
+}
+{
+"origin" "1664 -1472 -320"
+"target" "monster"
+"health" "0"
+"monstertype" "monster_apache"
+"targetname" "text_choper"
+"m_imaxlivechildren" "1"
+"delay" "5"
+"monstercount" "1"
+"angles" "0 0 0"
+"classname" "monstermaker"
+"$s_bspguy_map_source" "2"
+}
+{
+"model" "*85"
+"rendercolor" "0 0 0"
+"classname" "func_healthcharger"
+"$s_bspguy_map_source" "2"
+}
+{
+"origin" "3520 -1472 -448"
+"_light" "255 255 128 200"
+"angles" "0 0 0"
+"classname" "light_environment"
+"$s_bspguy_map_source" "2"
+}
+{
+"model" "*86"
+"skin" "-1"
+"renderamt" "255"
+"rendermode" "4"
+"rendercolor" "0 0 0"
+"classname" "func_illusionary"
+"$s_bspguy_map_source" "2"
+}
+{
+"origin" "3520 -1408 -448"
+"text_choper" "5"
+"targetname" "text_4"
+"classname" "multi_manager"
+"$s_bspguy_map_source" "2"
+}
+{
+"origin" "960 -1472 -832"
+"targetname" "monster"
+"health" "200"
+"monstertype" "monster_grunt_repel"
+"m_imaxlivechildren" "5"
+"delay" "2"
+"monstercount" "15"
+"angles" "0 0 0"
+"classname" "monstermaker"
+"$s_bspguy_map_source" "2"
+}
+{
+"origin" "704 -1472 -832"
+"target" "me"
+"rendercolor" "0 0 0"
+"renderamt" "255"
+"spawnflags" "39"
+"classname" "monster_alien_slave"
+"$s_bspguy_map_source" "2"
+}
+{
+"origin" "1215 -1791 -896"
+"angles" "0 0 0"
+"classname" "ammo_rpgclip"
+"$s_bspguy_map_source" "2"
+}
+{
+"origin" "1151 -1729 -896"
+"angles" "0 0 0"
+"classname" "ammo_rpgclip"
+"$s_bspguy_map_source" "2"
+}
+{
+"origin" "1264 -1856 -896"
+"angles" "0 0 0"
+"classname" "item_battery"
+"$s_bspguy_map_source" "2"
+}
+{
+"origin" "1407 -1983 -896"
+"angles" "0 0 0"
+"classname" "item_healthkit"
+"$s_bspguy_map_source" "2"
+}
+{
+"origin" "1344 -1919 -896"
+"angles" "0 0 0"
+"classname" "item_healthkit"
+"$s_bspguy_map_source" "2"
+}
+{
+"origin" "1089 -1665 -896"
+"angles" "0 0 0"
+"classname" "item_healthkit"
+"$s_bspguy_map_source" "2"
+}
+{
+"origin" "777 -1472 -896"
+"angles" "0 0 0"
+"classname" "item_healthkit"
+"$s_bspguy_map_source" "2"
+}
+{
+"origin" "511 -1471 -1664"
+"angles" "0 0 0"
+"classname" "item_healthkit"
+"$s_bspguy_map_source" "2"
+}
+{
+"model" "*87"
+"speed" "200"
+"height" "-768"
+"volume" "0.85"
+"stopsnd" "1"
+"movesnd" "3"
+"renderamt" "255"
+"rendermode" "4"
+"rendercolor" "0 0 0"
+"classname" "func_plat"
+"$s_bspguy_map_source" "2"
+"dmg" "9999"
+"origin" "0 0 -768"
+"spawnflags" "1"
+"targetname" "plat_1"
+"fireonclosed" "plat_1_top"
+"fireonopened" "plat_1_top"
+}
+{
+"origin" "192 -1472 -1216"
+"_light" "255 255 128 200"
+"classname" "light"
+"$s_bspguy_map_source" "2"
+}
+{
+"origin" "1088 -2048 -1472"
+"_light" "255 255 128 200"
+"classname" "light"
+"$s_bspguy_map_source" "2"
+}
+{
+"origin" "704 -1408 -2240"
+"netname" "Monster"
+"angles" "0 0 0"
+"rendercolor" "0 0 0"
+"spawnflags" "514"
+"classname" "monster_gargantua"
+"$s_bspguy_map_source" "2"
+}
+{
+"origin" "64 -1496 -765"
+"texture" "{C2A5G"
+"classname" "infodecal"
+"$s_bspguy_map_source" "2"
+}
+{
+"origin" "1135 -1132 -797"
+"texture" "{FAULT06"
+"classname" "infodecal"
+"$s_bspguy_map_source" "2"
+}
+{
+"origin" "1729 -1564 -896"
+"texture" "{FAULT06"
+"classname" "infodecal"
+"$s_bspguy_map_source" "2"
+}
+{
+"origin" "2345 -2112 -880"
+"texture" "{FAULT06"
+"classname" "infodecal"
+"$s_bspguy_map_source" "2"
+}
+{
+"origin" "2560 -1638 -790"
+"texture" "{FAULT06"
+"classname" "infodecal"
+"$s_bspguy_map_source" "2"
+}
+{
+"origin" "480 -1575 -1664"
+"texture" "{OIL1"
+"classname" "infodecal"
+"$s_bspguy_map_source" "2"
+}
+{
+"origin" "479 -1519 -1664"
+"texture" "{OIL1"
+"classname" "infodecal"
+"$s_bspguy_map_source" "2"
+}
+{
+"origin" "413 -1531 -1664"
+"texture" "{TIRE1"
+"classname" "infodecal"
+"$s_bspguy_map_source" "2"
+}
+{
+"origin" "540 -1459 -1664"
+"texture" "{TIRE1"
+"classname" "infodecal"
+"$s_bspguy_map_source" "2"
+}
+{
+"origin" "564 -1292 -2304"
+"texture" "{OIL1"
+"classname" "infodecal"
+"$s_bspguy_map_source" "2"
+}
+{
+"origin" "855 -1169 -2304"
+"texture" "{OIL1"
+"classname" "infodecal"
+"$s_bspguy_map_source" "2"
+}
+{
+"origin" "673 -2028 -2304"
+"texture" "{OIL1"
+"classname" "infodecal"
+"$s_bspguy_map_source" "2"
+}
+{
+"origin" "319 -1235 -2304"
+"texture" "{OIL1"
+"classname" "infodecal"
+"$s_bspguy_map_source" "2"
+}
+{
+"origin" "699 -2343 -1984"
+"texture" "{OIL1"
+"classname" "infodecal"
+"$s_bspguy_map_source" "2"
+}
+{
+"origin" "1085 -2368 -1895"
+"texture" "{OIL1"
+"classname" "infodecal"
+"$s_bspguy_map_source" "2"
+}
+{
+"origin" "2071 -1408 -896"
+"texture" "{OIL1"
+"classname" "infodecal"
+"$s_bspguy_map_source" "2"
+}
+{
+"origin" "1390 -1226 -896"
+"texture" "{OIL1"
+"classname" "infodecal"
+"$s_bspguy_map_source" "2"
+}
+{
+"origin" "2301 -1103 -896"
+"texture" "{OIL1"
+"classname" "infodecal"
+"$s_bspguy_map_source" "2"
+}
+{
+"origin" "1845 -1912 -896"
+"texture" "{OIL1"
+"classname" "infodecal"
+"$s_bspguy_map_source" "2"
+}
+{
+"origin" "2834 -1362 -896"
+"texture" "{OIL1"
+"classname" "infodecal"
+"$s_bspguy_map_source" "2"
+}
+{
+"model" "*88"
+"renderamt" "255"
+"rendermode" "4"
+"rendercolor" "0 0 0"
+"classname" "func_wall"
+"$s_bspguy_map_source" "2"
+}
+{
+"model" "*89"
+"renderamt" "255"
+"rendermode" "4"
+"rendercolor" "0 0 0"
+"classname" "func_wall"
+"$s_bspguy_map_source" "2"
+}
+{
+"model" "*90"
+"skin" "-1"
+"renderamt" "255"
+"rendermode" "4"
+"rendercolor" "0 0 0"
+"classname" "func_illusionary"
+"$s_bspguy_map_source" "2"
+}
+{
+"model" "*91"
+"speed" "100"
+"height" "320"
+"volume" "0.85"
+"stopsnd" "1"
+"movesnd" "3"
+"renderamt" "255"
+"rendermode" "4"
+"rendercolor" "0 0 0"
+"classname" "func_plat"
+"$s_bspguy_map_source" "2"
+}
+{
+"model" "*92"
+"lip" "32"
+"wait" "-1"
+"stopsnd" "5"
+"movesnd" "5"
+"speed" "100"
+"angles" "-90 0 0"
+"rendercolor" "0 0 0"
+"spawnflags" "512"
+"classname" "func_door"
+"$s_bspguy_map_source" "2"
+}
+{
+"model" "*93"
+"lip" "6"
+"wait" "-1"
+"stopsnd" "5"
+"movesnd" "5"
+"speed" "100"
+"angles" "90 0 0"
+"rendercolor" "0 0 0"
+"classname" "func_door"
+"$s_bspguy_map_source" "2"
+}
+{
+"origin" "1663 -2368 -778"
+"targetname" "2"
+"classname" "info_landmark"
+"$s_bspguy_map_source" "2"
+}
+{
+"model" "*94"
+"speed" "200"
+"height" "-1408"
+"volume" "0.85"
+"stopsnd" "3"
+"movesnd" "3"
+"renderamt" "255"
+"rendermode" "4"
+"rendercolor" "0 0 0"
+"classname" "func_plat"
+"$s_bspguy_map_source" "2"
+"targetname" "plat_2"
+"spawnflags" "1"
+"origin" "0 0 -1408"
+"fireonclosed" "plat_2_top"
+"dmg" "9999"
+}
+{
+"origin" "1471 -2368 -1473"
+"_light" "255 255 128 200"
+"classname" "light"
+"$s_bspguy_map_source" "2"
+}
+{
+"origin" "832 -2367 -1792"
+"_light" "255 255 128 200"
+"classname" "light"
+"$s_bspguy_map_source" "2"
+}
+{
+"origin" "704 -1402 -1856"
+"_light" "255 255 128 400"
+"classname" "light"
+"$s_bspguy_map_source" "2"
+}
+{
+"origin" "704 -2357 -2112"
+"_light" "255 255 128 200"
+"classname" "light"
+"$s_bspguy_map_source" "2"
+}
+{
+"origin" "1792 -2368 -2096"
+"_light" "255 255 128 200"
+"classname" "light"
+"$s_bspguy_map_source" "2"
+}
+{
+"origin" "1407 -2373 -768"
+"_light" "255 255 128 200"
+"classname" "light"
+"$s_bspguy_map_source" "2"
+}
+{
+"origin" "1792 -2368 -1522"
+"_light" "255 255 128 200"
+"classname" "light"
+"$s_bspguy_map_source" "2"
+}
+{
+"origin" "1791 -2369 -1088"
+"_light" "255 255 128 200"
+"classname" "light"
+"$s_bspguy_map_source" "2"
+}
+{
+"origin" "1792 -2368 -768"
+"_light" "255 255 128 200"
+"classname" "light"
+"$s_bspguy_map_source" "2"
+}
+{
+"origin" "832 -2111 -1648"
+"classname" "weapon_handgrenade"
+"$s_bspguy_map_source" "2"
+}
+{
+"model" "*95"
+"targetname" "nope_3"
+"locked_sound" "10"
+"lip" "32"
+"wait" "-1"
+"speed" "100"
+"angles" "0 0 0"
+"rendercolor" "0 0 0"
+"classname" "func_door"
+"$s_bspguy_map_source" "2"
+}
+{
+"origin" "832 -2112 -1600"
+"pose" "1"
+"rendercolor" "0 0 0"
+"classname" "monster_barney_dead"
+"$s_bspguy_map_source" "2"
+}
+{
+"origin" "576 -1472 -1600"
+"angles" "0 180 0"
+"rendercolor" "0 0 0"
+"classname" "monster_barney_dead"
+"$s_bspguy_map_source" "2"
+}
+{
+"origin" "512 -1472 -1600"
+"angles" "0 90 0"
+"pose" "1"
+"body" "-1"
+"rendercolor" "0 0 0"
+"classname" "monster_scientist_dead"
+"$s_bspguy_map_source" "2"
+}
+{
+"model" "*96"
+"lip" "32"
+"wait" "-1"
+"stopsnd" "5"
+"movesnd" "5"
+"speed" "100"
+"angles" "-90 0 0"
+"rendercolor" "0 0 0"
+"classname" "func_door"
+"$s_bspguy_map_source" "2"
+}
+{
+"model" "*97"
+"lip" "6"
+"wait" "-1"
+"stopsnd" "5"
+"movesnd" "5"
+"speed" "100"
+"angles" "90 0 0"
+"rendercolor" "0 0 0"
+"classname" "func_door"
+"$s_bspguy_map_source" "2"
+}
+{
+"model" "*98"
+"targetname" "nope_3"
+"locked_sound" "10"
+"lip" "6"
+"wait" "-1"
+"stopsnd" "5"
+"movesnd" "5"
+"speed" "100"
+"angles" "0 0 0"
+"rendercolor" "0 0 0"
+"classname" "func_door"
+"$s_bspguy_map_source" "2"
+}
+{
+"origin" "193 -1471 -832"
+"targetname" "me"
+"classname" "path_corner"
+"$s_bspguy_map_source" "2"
+}
+{
+"origin" "705 -2305 -1920"
+"classname" "weapon_handgrenade"
+"$s_bspguy_map_source" "2"
+}
+{
+"origin" "3936 -1280 -512"
+"targetname" "nope_3"
+"target" "bspguy_mapchange"
+"spawnflags" "1"
+"triggerstate" "0"
+"delay" "0"
+"$s_next_map" "1"
+"$s_bspguy_map_source" "2"
+"classname" "trigger_relay"
+}
+{
+"origin" "3776 -1343 -508"
+"angles" "0 180 0"
+"targetname" "1_2"
+"classname" "info_landmark"
+"$s_bspguy_map_source" "2"
+}
+{
+"model" "*99"
+"classname" "trigger_autosave"
+"$s_bspguy_map_source" "2"
+}
+{
+"origin" "-3072 321 -1152"
+"health" "0"
+"monstertype" "monster_human_grunt"
+"targetname" "monster_6"
+"m_imaxlivechildren" "5"
+"delay" "5"
+"monstercount" "1"
+"angles" "0 0 0"
+"spawnflags" "1"
+"classname" "monstermaker"
+"$s_bspguy_map_source" "3"
+}
+{
+"origin" "-3008 320 -1216"
+"weapons" "5"
+"netname" "Monster"
+"angles" "0 0 0"
+"rendercolor" "0 0 0"
+"spawnflags" "7"
+"classname" "monster_human_grunt"
+"$s_bspguy_map_source" "3"
+}
+{
+"model" "*68"
+"target" "monster_6"
+"spawnflags" "5"
+"classname" "trigger_once"
+"$s_bspguy_map_source" "3"
+}
+{
+"origin" "-3009 561 -1280"
+"rendercolor" "0 0 0"
+"classname" "monster_barnacle"
+"$s_bspguy_map_source" "3"
+}
+{
+"origin" "-3072 512 -1280"
+"rendercolor" "0 0 0"
+"classname" "monster_barnacle"
+"$s_bspguy_map_source" "3"
+}
+{
+"origin" "-3136 448 -1280"
+"rendercolor" "0 0 0"
+"classname" "monster_barnacle"
+"$s_bspguy_map_source" "3"
+}
+{
+"origin" "-2801 447 -1148"
+"rendercolor" "0 0 0"
+"classname" "monster_barnacle"
+"$s_bspguy_map_source" "3"
+}
+{
+"origin" "-2736 448 -1148"
+"rendercolor" "0 0 0"
+"classname" "monster_barnacle"
+"$s_bspguy_map_source" "3"
+}
+{
+"origin" "-2672 448 -1148"
+"rendercolor" "0 0 0"
+"classname" "monster_barnacle"
+"$s_bspguy_map_source" "3"
+}
+{
+"origin" "-2800 384 -1148"
+"rendercolor" "0 0 0"
+"classname" "monster_barnacle"
+"$s_bspguy_map_source" "3"
+}
+{
+"origin" "-2736 384 -1148"
+"rendercolor" "0 0 0"
+"classname" "monster_barnacle"
+"$s_bspguy_map_source" "3"
+}
+{
+"origin" "-2672 384 -1148"
+"rendercolor" "0 0 0"
+"classname" "monster_barnacle"
+"$s_bspguy_map_source" "3"
+}
+{
+"origin" "-2608 448 -1148"
+"rendercolor" "0 0 0"
+"classname" "monster_barnacle"
+"$s_bspguy_map_source" "3"
+}
+{
+"origin" "-2608 384 -1148"
+"rendercolor" "0 0 0"
+"classname" "monster_barnacle"
+"$s_bspguy_map_source" "3"
+}
+{
+"origin" "-2544 448 -1148"
+"rendercolor" "0 0 0"
+"classname" "monster_barnacle"
+"$s_bspguy_map_source" "3"
+}
+{
+"origin" "-2544 384 -1148"
+"rendercolor" "0 0 0"
+"classname" "monster_barnacle"
+"$s_bspguy_map_source" "3"
+}
+{
+"origin" "-3008 448 -1568"
+"netname" "Monster"
+"angles" "0 0 0"
+"rendercolor" "0 0 0"
+"spawnflags" "7"
+"classname" "monster_ichthyosaur"
+"$s_bspguy_map_source" "3"
+}
+{
+"origin" "-2784 96 -1376"
+"netname" "Monster"
+"angles" "0 0 0"
+"rendercolor" "0 0 0"
+"classname" "monster_headcrab"
+"$s_bspguy_map_source" "3"
+}
+{
+"origin" "-2720 96 -1376"
+"netname" "Monster"
+"angles" "0 0 0"
+"rendercolor" "0 0 0"
+"classname" "monster_headcrab"
+"$s_bspguy_map_source" "3"
+}
+{
+"origin" "-2848 96 -1376"
+"netname" "Monster"
+"angles" "0 0 0"
+"rendercolor" "0 0 0"
+"classname" "monster_headcrab"
+"$s_bspguy_map_source" "3"
+}
+{
+"origin" "-1728 832 -1152"
+"_light" "255 255 128 200"
+"classname" "light"
+"$s_bspguy_map_source" "3"
+}
+{
+"origin" "-3071 320 -1089"
+"_light" "255 128 0 89"
+"classname" "light"
+"$s_bspguy_map_source" "3"
+}
+{
+"origin" "-3264 129 -1535"
+"_light" "255 255 128 50"
+"classname" "light"
+"$s_bspguy_map_source" "3"
+}
+{
+"origin" "-2816 416 -1184"
+"_light" "255 255 128 25"
+"classname" "light"
+"$s_bspguy_map_source" "3"
+}
+{
+"origin" "-3007 794 -1536"
+"_light" "255 255 128 50"
+"classname" "light"
+"$s_bspguy_map_source" "3"
+}
+{
+"origin" "-2623 192 -1280"
+"_light" "255 255 128 89"
+"classname" "light"
+"$s_bspguy_map_source" "3"
+}
+{
+"origin" "-3648 961 -1856"
+"_light" "255 255 128 89"
+"classname" "light"
+"$s_bspguy_map_source" "3"
+}
+{
+"model" "*142"
+"target" "bspguy_tele_4"
+"$s_next_map" "4"
+"$s_bspguy_map_source" "3"
+"classname" "trigger_teleport"
+"origin" "-4000 800 -2048"
+"targetname" "bspguy_nodelete"
+"spawnflags" "896"
+"teleport_cooldown" "0"
+}
+{
+"origin" "-3968 784 -1984"
+"targetname" "3"
+"classname" "info_landmark"
+"$s_bspguy_map_source" "3"
+}
+{
+"model" "*69"
+"classname" "func_ladder"
+"$s_bspguy_map_source" "3"
+}
+{
+"model" "*70"
+"renderamt" "255"
+"rendermode" "4"
+"rendercolor" "0 0 0"
+"classname" "func_wall"
+"$s_bspguy_map_source" "3"
+}
+{
+"origin" "-4225 941 -1728"
+"_light" "255 255 128 89"
+"classname" "light"
+"$s_bspguy_map_source" "3"
+}
+{
+"origin" "-3840 999 -2304"
+"_light" "255 255 128 50"
+"classname" "light"
+"$s_bspguy_map_source" "3"
+}
+{
+"origin" "-2752 948 -1728"
+"_light" "255 255 128 89"
+"classname" "light"
+"$s_bspguy_map_source" "3"
+}
+{
+"model" "*71"
+"classname" "func_ladder"
+"$s_bspguy_map_source" "3"
+}
+{
+"origin" "-3456 960 -1920"
+"netname" "Monster"
+"angles" "0 0 0"
+"rendercolor" "0 0 0"
+"classname" "monster_alien_slave"
+"$s_bspguy_map_source" "3"
+}
+{
+"origin" "-3328 960 -1920"
+"netname" "Monster"
+"angles" "0 0 0"
+"rendercolor" "0 0 0"
+"classname" "monster_alien_slave"
+"$s_bspguy_map_source" "3"
+}
+{
+"origin" "-3200 960 -1920"
+"netname" "Monster"
+"angles" "0 0 0"
+"rendercolor" "0 0 0"
+"classname" "monster_alien_slave"
+"$s_bspguy_map_source" "3"
+}
+{
+"origin" "-3072 960 -1920"
+"netname" "Monster"
+"angles" "0 0 0"
+"rendercolor" "0 0 0"
+"classname" "monster_alien_slave"
+"$s_bspguy_map_source" "3"
+}
+{
+"origin" "-2944 960 -1920"
+"netname" "Monster"
+"angles" "0 0 0"
+"rendercolor" "0 0 0"
+"classname" "monster_alien_grunt"
+"$s_bspguy_map_source" "3"
+}
+{
+"origin" "-3904 960 -2336"
+"netname" "Monster"
+"angles" "0 0 0"
+"rendercolor" "0 0 0"
+"spawnflags" "7"
+"classname" "monster_ichthyosaur"
+"$s_bspguy_map_source" "3"
+}
+{
+"model" "*72"
+"material" "2"
+"health" "1"
+"renderamt" "255"
+"rendermode" "4"
+"rendercolor" "0 0 0"
+"classname" "func_breakable"
+"$s_bspguy_map_source" "3"
+}
+{
+"model" "*73"
+"material" "2"
+"health" "1"
+"renderamt" "255"
+"rendermode" "4"
+"rendercolor" "0 0 0"
+"classname" "func_breakable"
+"$s_bspguy_map_source" "3"
+}
+{
+"model" "*74"
+"locked_sound" "12"
+"wait" "3"
+"speed" "5"
+"targetname" "nope_7"
+"rendercolor" "0 0 0"
+"classname" "func_door"
+"$s_bspguy_map_source" "3"
+}
+{
+"model" "*75"
+"classname" "func_monsterclip"
+"$s_bspguy_map_source" "3"
+}
+{
+"model" "*76"
+"classname" "func_monsterclip"
+"$s_bspguy_map_source" "3"
+}
+{
+"model" "*77"
+"classname" "trigger_autosave"
+"$s_bspguy_map_source" "3"
+}
+{
+"origin" "-1536 832 -1152"
+"targetname" "2_5"
+"classname" "info_landmark"
+"$s_bspguy_map_source" "3"
+}
+{
+"origin" "-1376 832 -1184"
+"targetname" "no"
+"target" "bspguy_mapchange"
+"spawnflags" "1"
+"triggerstate" "0"
+"delay" "0"
+"$s_next_map" "2"
+"$s_bspguy_map_source" "3"
+"classname" "trigger_relay"
+}
+{
+"model" "*78"
+"rendercolor" "0 0 0"
+"classname" "func_monsterclip"
+"$s_bspguy_map_source" "3"
+}
+{
+"model" "*34"
+"explodemagnitude" "15"
+"spawnobject" "20"
+"health" "100"
+"renderamt" "55"
+"rendermode" "2"
+"rendercolor" "0 0 0"
+"classname" "func_breakable"
+"$s_bspguy_map_source" "4"
+}
+{
+"origin" "448 832 -1920"
+"_light" "255 255 128 200"
+"angles" "0 0 0"
+"classname" "light_environment"
+"$s_bspguy_map_source" "4"
+}
+{
+"origin" "896 640 -1920"
+"_light" "255 255 128 200"
+"classname" "light"
+"$s_bspguy_map_source" "4"
+}
+{
+"origin" "1712 1392 -1744"
+"_light" "255 255 128 34"
+"classname" "light"
+"$s_bspguy_map_source" "4"
+}
+{
+"origin" "448 1088 -1920"
+"health" "500"
+"netname" "Big Muma of the gas meter"
+"angles" "0 0 0"
+"rendercolor" "0 0 0"
+"spawnflags" "2"
+"classname" "monster_bigmomma"
+"$s_bspguy_map_source" "4"
+}
+{
+"origin" "256 1344 -1856"
+"netname" "Monster Mash Lover"
+"angles" "0 0 0"
+"rendercolor" "0 0 0"
+"spawnflags" "2"
+"classname" "monster_alien_controller"
+"$s_bspguy_map_source" "4"
+}
+{
+"origin" "576 1344 -1856"
+"netname" "n00b"
+"angles" "0 0 0"
+"rendercolor" "0 0 0"
+"spawnflags" "2"
+"classname" "monster_alien_controller"
+"$s_bspguy_map_source" "4"
+}
+{
+"origin" "576 832 -1856"
+"health" "0"
+"netname" "Hay I can see you through the winow"
+"angles" "0 0 0"
+"rendercolor" "0 0 0"
+"spawnflags" "2"
+"classname" "monster_alien_controller"
+"$s_bspguy_map_source" "4"
+}
+{
+"origin" "256 832 -1856"
+"health" "150"
+"netname" "l33t"
+"angles" "0 0 0"
+"rendercolor" "0 0 0"
+"spawnflags" "2"
+"classname" "monster_alien_controller"
+"$s_bspguy_map_source" "4"
+}
+{
+"origin" "1664 960 -1832"
+"netname" "The spawn hall grunt"
+"angles" "0 0 0"
+"rendercolor" "0 0 0"
+"spawnflags" "2"
+"classname" "monster_alien_grunt"
+"$s_bspguy_map_source" "4"
+}
+{
+"origin" "1664 1088 -1832"
+"netname" "The spawn hall Grunt"
+"angles" "0 0 0"
+"rendercolor" "0 0 0"
+"classname" "monster_alien_grunt"
+"$s_bspguy_map_source" "4"
+}
+{
+"origin" "1664 1216 -1832"
+"netname" "Monster"
+"angles" "0 0 0"
+"rendercolor" "0 0 0"
+"spawnflags" "2"
+"classname" "monster_alien_slave"
+"$s_bspguy_map_source" "4"
+}
+{
+"origin" "1664 1344 -1832"
+"netname" "Monster"
+"angles" "0 0 0"
+"rendercolor" "0 0 0"
+"spawnflags" "2"
+"classname" "monster_alien_slave"
+"$s_bspguy_map_source" "4"
+}
+{
+"model" "*35"
+"explodemagnitude" "15"
+"spawnobject" "20"
+"health" "100"
+"renderamt" "55"
+"rendermode" "2"
+"rendercolor" "0 0 0"
+"classname" "func_breakable"
+"$s_bspguy_map_source" "4"
+}
+{
+"model" "*36"
+"classname" "func_ladder"
+"$s_bspguy_map_source" "4"
+}
+{
+"model" "*37"
+"skin" "-1"
+"renderamt" "255"
+"rendermode" "4"
+"rendercolor" "0 0 0"
+"classname" "func_illusionary"
+"$s_bspguy_map_source" "4"
+}
+{
+"origin" "896 1088 -1600"
+"netname" "Monster"
+"angles" "0 0 0"
+"rendercolor" "0 0 0"
+"classname" "monster_alien_slave"
+"$s_bspguy_map_source" "4"
+}
+{
+"origin" "832 1024 -1600"
+"netname" "Monster"
+"angles" "0 0 0"
+"rendercolor" "0 0 0"
+"classname" "monster_alien_slave"
+"$s_bspguy_map_source" "4"
+}
+{
+"origin" "832 1152 -1600"
+"netname" "Monster"
+"angles" "0 0 0"
+"rendercolor" "0 0 0"
+"classname" "monster_alien_slave"
+"$s_bspguy_map_source" "4"
+}
+{
+"origin" "1152 1088 -1472"
+"netname" "Monster"
+"angles" "0 0 0"
+"rendercolor" "0 0 0"
+"classname" "monster_alien_grunt"
+"$s_bspguy_map_source" "4"
+}
+{
+"origin" "1280 1088 -1472"
+"netname" "Monster"
+"angles" "0 0 0"
+"rendercolor" "0 0 0"
+"classname" "monster_alien_grunt"
+"$s_bspguy_map_source" "4"
+}
+{
+"model" "*38"
+"damagetype" "1"
+"dmg" "999"
+"classname" "trigger_hurt"
+"$s_bspguy_map_source" "4"
+}
+{
+"origin" "1280 1088 -1280"
+"_light" "255 255 128 789"
+"angles" "0 0 0"
+"classname" "light_environment"
+"$s_bspguy_map_source" "4"
+}
+{
+"model" "*39"
+"skin" "-1"
+"renderamt" "255"
+"rendermode" "4"
+"rendercolor" "0 0 0"
+"classname" "func_illusionary"
+"$s_bspguy_map_source" "4"
+}
+{
+"model" "*40"
+"skin" "-1"
+"renderamt" "255"
+"rendermode" "4"
+"rendercolor" "0 0 0"
+"classname" "func_illusionary"
+"$s_bspguy_map_source" "4"
+}
+{
+"model" "*41"
+"skin" "-1"
+"renderamt" "255"
+"rendermode" "4"
+"rendercolor" "0 0 0"
+"classname" "func_illusionary"
+"$s_bspguy_map_source" "4"
+}
+{
+"model" "*42"
+"skin" "-1"
+"renderamt" "255"
+"rendermode" "4"
+"rendercolor" "0 0 0"
+"classname" "func_illusionary"
+"$s_bspguy_map_source" "4"
+}
+{
+"model" "*43"
+"skin" "-1"
+"rendermode" "4"
+"renderamt" "255"
+"rendercolor" "0 0 0"
+"classname" "func_illusionary"
+"$s_bspguy_map_source" "4"
+}
+{
+"model" "*44"
+"skin" "-1"
+"renderamt" "255"
+"rendermode" "4"
+"rendercolor" "0 0 0"
+"classname" "func_illusionary"
+"$s_bspguy_map_source" "4"
+}
+{
+"model" "*45"
+"skin" "-1"
+"renderamt" "255"
+"rendermode" "4"
+"rendercolor" "0 0 0"
+"classname" "func_illusionary"
+"$s_bspguy_map_source" "4"
+}
+{
+"model" "*46"
+"skin" "-1"
+"renderamt" "255"
+"rendermode" "4"
+"rendercolor" "0 0 0"
+"classname" "func_illusionary"
+"$s_bspguy_map_source" "4"
+}
+{
+"model" "*47"
+"skin" "-1"
+"renderamt" "255"
+"rendermode" "4"
+"rendercolor" "0 0 0"
+"classname" "func_illusionary"
+"$s_bspguy_map_source" "4"
+}
+{
+"model" "*48"
+"stopsnd" "5"
+"movesnd" "1"
+"wait" "4"
+"speed" "100"
+"angles" "0 270 0"
+"rendercolor" "0 0 0"
+"classname" "func_door"
+"$s_bspguy_map_source" "4"
+}
+{
+"model" "*49"
+"targetname" "light switch"
+"target" "light"
+"rendercolor" "0 0 0"
+"wait" "3"
+"sounds" "9"
+"speed" "5"
+"spawnflags" "1"
+"classname" "func_button"
+"$s_bspguy_map_source" "4"
+"origin" "32 0 -8"
+}
+{
+"style" "32"
+"origin" "1440 264 -1696"
+"targetname" "light"
+"_light" "255 255 128 200"
+"classname" "light"
+"$s_bspguy_map_source" "4"
+}
+{
+"origin" "1216 256 -1728"
+"_light" "255 255 128 200"
+"classname" "light"
+"$s_bspguy_map_source" "4"
+}
+{
+"origin" "1216 128 -1984"
+"_light" "255 255 128 200"
+"classname" "light"
+"$s_bspguy_map_source" "4"
+}
+{
+"origin" "1652 1072 -1856"
+"angles" "0 0 0"
+"classname" "weapon_9mmAR"
+"$s_bspguy_map_source" "4"
+}
+{
+"origin" "1216 1088 -2112"
+"netname" "Monster"
+"angles" "0 0 0"
+"rendercolor" "0 0 0"
+"spawnflags" "7"
+"classname" "monster_ichthyosaur"
+"$s_bspguy_map_source" "4"
+}
+{
+"origin" "1151 905 -2048"
+"netname" "Monster"
+"angles" "0 0 0"
+"rendercolor" "0 0 0"
+"spawnflags" "7"
+"classname" "monster_ichthyosaur"
+"$s_bspguy_map_source" "4"
+}
+{
+"origin" "1215 128 -2039"
+"netname" "Monster"
+"angles" "0 0 0"
+"rendercolor" "0 0 0"
+"spawnflags" "7"
+"classname" "monster_ichthyosaur"
+"$s_bspguy_map_source" "4"
+}
+{
+"model" "*50"
+"spawnobject" "7"
+"material" "2"
+"health" "1"
+"rendermode" "4"
+"renderamt" "255"
+"rendercolor" "0 0 0"
+"classname" "func_breakable"
+"$s_bspguy_map_source" "4"
+}
+{
+"origin" "1472 832 -1824"
+"netname" "Monster"
+"angles" "0 0 0"
+"rendercolor" "0 0 0"
+"classname" "monster_alien_slave"
+"$s_bspguy_map_source" "4"
+}
+{
+"model" "*143"
+"target" "bspguy_tele_5"
+"$s_next_map" "5"
+"$s_bspguy_map_source" "4"
+"classname" "trigger_teleport"
+"origin" "1472 256 -1792"
+"targetname" "bspguy_nodelete"
+"spawnflags" "896"
+"teleport_cooldown" "0"
+}
+{
+"origin" "1536 255 -1725"
+"targetname" "4"
+"classname" "info_landmark"
+"$s_bspguy_map_source" "4"
+}
+{
+"origin" "576 1088 -1344"
+"targetname" "choper"
+"health" "0"
+"respawn_as_playerally" "0"
+"monstertype" "monster_apache"
+"m_imaxlivechildren" "5"
+"delay" "5"
+"monstercount" "1"
+"angles" "0 0 0"
+"classname" "monstermaker"
+"$s_bspguy_map_source" "4"
+}
+{
+"model" "*51"
+"target" "choper"
+"classname" "trigger_once"
+"$s_bspguy_map_source" "4"
+}
+{
+"model" "*52"
+"damagetype" "4"
+"dmg" "10"
+"classname" "trigger_hurt"
+"$s_bspguy_map_source" "4"
+}
+{
+"model" "*53"
+"damagetype" "4"
+"dmg" "10"
+"rendercolor" "0 0 0"
+"classname" "trigger_hurt"
+"$s_bspguy_map_source" "4"
+}
+{
+"model" "*54"
+"damagetype" "4"
+"dmg" "10"
+"rendercolor" "0 0 0"
+"classname" "trigger_hurt"
+"$s_bspguy_map_source" "4"
+}
+{
+"model" "*55"
+"damagetype" "4"
+"dmg" "10"
+"rendercolor" "0 0 0"
+"classname" "trigger_hurt"
+"$s_bspguy_map_source" "4"
+}
+{
+"model" "*56"
+"damagetype" "4"
+"dmg" "10"
+"rendercolor" "0 0 0"
+"classname" "trigger_hurt"
+"$s_bspguy_map_source" "4"
+}
+{
+"model" "*57"
+"damagetype" "4"
+"dmg" "10"
+"rendercolor" "0 0 0"
+"classname" "trigger_hurt"
+"$s_bspguy_map_source" "4"
+}
+{
+"model" "*58"
+"damagetype" "4"
+"dmg" "10"
+"rendercolor" "0 0 0"
+"classname" "trigger_hurt"
+"$s_bspguy_map_source" "4"
+}
+{
+"model" "*59"
+"damagetype" "4"
+"dmg" "10"
+"rendercolor" "0 0 0"
+"classname" "trigger_hurt"
+"$s_bspguy_map_source" "4"
+}
+{
+"model" "*60"
+"damagetype" "4"
+"dmg" "10"
+"rendercolor" "0 0 0"
+"classname" "trigger_hurt"
+"$s_bspguy_map_source" "4"
+}
+{
+"model" "*61"
+"classname" "func_monsterclip"
+"$s_bspguy_map_source" "4"
+}
+{
+"model" "*62"
+"rendercolor" "0 0 0"
+"classname" "func_monsterclip"
+"$s_bspguy_map_source" "4"
+}
+{
+"origin" "888 1144 -1816"
+"classname" "info_player_deathmatch"
+"$s_bspguy_map_source" "4"
+"angles" "0 -90 0"
+"targetname" "section4_spawns"
+}
+{
+"origin" "896 1152 -1888"
+"targetname" "3_8"
+"classname" "info_landmark"
+"$s_bspguy_map_source" "4"
+}
+{
+"model" "*63"
+"classname" "trigger_autosave"
+"$s_bspguy_map_source" "4"
+}
+{
+"model" "*64"
+"classname" "func_ladder"
+"$s_bspguy_map_source" "4"
+}
+{
+"model" "*65"
+"skin" "-1"
+"renderamt" "255"
+"rendermode" "4"
+"rendercolor" "0 0 0"
+"classname" "func_illusionary"
+"$s_bspguy_map_source" "4"
+}
+{
+"model" "*66"
+"skin" "-1"
+"renderamt" "255"
+"rendermode" "4"
+"rendercolor" "0 0 0"
+"classname" "func_illusionary"
+"$s_bspguy_map_source" "4"
+}
+{
+"model" "*67"
+"rendercolor" "0 0 0"
+"classname" "func_ladder"
+"$s_bspguy_map_source" "4"
+}
+{
+"model" "*3"
+"target" "9900"
+"rendercolor" "0 0 0"
+"locked_sentence" "9"
+"wait" "-1"
+"sounds" "9"
+"speed" "5"
+"spawnflags" "1"
+"classname" "func_button"
+"$s_bspguy_map_source" "5"
+}
+{
+"model" "*4"
+"renderamt" "55"
+"rendermode" "2"
+"rendercolor" "0 0 0"
+"classname" "func_wall"
+"$s_bspguy_map_source" "5"
+}
+{
+"model" "*5"
+"rendercolor" "0 0 0"
+"explosion" "1"
+"material" "1"
+"health" "90"
+"spawnflags" "256"
+"classname" "func_breakable"
+"$s_bspguy_map_source" "5"
+}
+{
+"origin" "-832 -960 960"
+"weapons" "1"
+"netname" "Monster"
+"angles" "0 0 0"
+"rendercolor" "0 0 0"
+"classname" "monster_human_grunt"
+"$s_bspguy_map_source" "5"
+}
+{
+"origin" "-832 -1024 960"
+"weapons" "1"
+"netname" "Monster"
+"angles" "0 0 0"
+"rendercolor" "0 0 0"
+"classname" "monster_human_grunt"
+"$s_bspguy_map_source" "5"
+}
+{
+"model" "*6"
+"renderamt" "55"
+"rendermode" "2"
+"rendercolor" "0 0 0"
+"classname" "func_wall"
+"$s_bspguy_map_source" "5"
+}
+{
+"model" "*7"
+"target" "vox"
+"targetname" "button"
+"rendercolor" "0 0 0"
+"wait" "3"
+"sounds" "9"
+"speed" "5"
+"spawnflags" "1"
+"classname" "func_button"
+"$s_bspguy_map_source" "5"
+}
+{
+"model" "*8"
+"target" "door"
+"targetname" "button1"
+"rendercolor" "0 0 0"
+"wait" "-1"
+"sounds" "9"
+"speed" "5"
+"spawnflags" "1"
+"classname" "func_button"
+"$s_bspguy_map_source" "5"
+}
+{
+"model" "*9"
+"lip" "6"
+"stopsnd" "1"
+"movesnd" "4"
+"targetname" "door"
+"wait" "-1"
+"speed" "100"
+"angles" "-90 0 0"
+"rendercolor" "0 0 0"
+"classname" "func_door"
+"$s_bspguy_map_source" "5"
+}
+{
+"style" "32"
+"origin" "-640 -320 960"
+"targetname" "vox"
+"_light" "255 255 128 200"
+"classname" "light"
+"$s_bspguy_map_source" "5"
+}
+{
+"style" "32"
+"origin" "-1088 -768 960"
+"targetname" "vox"
+"_light" "255 255 128 200"
+"classname" "light"
+"$s_bspguy_map_source" "5"
+}
+{
+"origin" "-1344 -1024 1024"
+"netname" "Monster"
+"angles" "0 0 0"
+"rendercolor" "0 0 0"
+"classname" "monster_alien_grunt"
+"$s_bspguy_map_source" "5"
+}
+{
+"style" "32"
+"origin" "-1088 -320 960"
+"targetname" "vox"
+"_light" "255 255 128 200"
+"classname" "light"
+"$s_bspguy_map_source" "5"
+}
+{
+"origin" "-1024 -320 960"
+"_light" "255 255 128 50"
+"classname" "light"
+"$s_bspguy_map_source" "5"
+}
+{
+"origin" "-1088 -704 960"
+"_light" "255 255 128 50"
+"classname" "light"
+"$s_bspguy_map_source" "5"
+}
+{
+"origin" "-576 -320 960"
+"_light" "255 255 128 50"
+"classname" "light"
+"$s_bspguy_map_source" "5"
+}
+{
+"origin" "-1088 -1920 1216"
+"_light" "255 255 128 900"
+"classname" "light"
+"$s_bspguy_map_source" "5"
+}
+{
+"model" "*10"
+"renderamt" "255"
+"rendermode" "4"
+"rendercolor" "0 0 0"
+"classname" "func_wall"
+"$s_bspguy_map_source" "5"
+}
+{
+"origin" "-1072 -1264 960"
+"_light" "255 255 128 123"
+"classname" "light"
+"$s_bspguy_map_source" "5"
+}
+{
+"model" "*11"
+"renderamt" "255"
+"rendermode" "4"
+"rendercolor" "0 0 0"
+"classname" "func_wall"
+"$s_bspguy_map_source" "5"
+}
+{
+"model" "*12"
+"renderamt" "255"
+"rendermode" "4"
+"rendercolor" "0 0 0"
+"classname" "func_wall"
+"$s_bspguy_map_source" "5"
+}
+{
+"model" "*13"
+"rendermode" "4"
+"renderamt" "255"
+"rendercolor" "0 0 0"
+"classname" "func_wall"
+"$s_bspguy_map_source" "5"
+}
+{
+"model" "*14"
+"renderamt" "255"
+"rendermode" "4"
+"rendercolor" "0 0 0"
+"classname" "func_wall"
+"$s_bspguy_map_source" "5"
+}
+{
+"model" "*15"
+"renderamt" "255"
+"rendermode" "4"
+"rendercolor" "0 0 0"
+"classname" "func_wall"
+"$s_bspguy_map_source" "5"
+}
+{
+"model" "*16"
+"renderamt" "255"
+"rendermode" "4"
+"rendercolor" "0 0 0"
+"classname" "func_wall"
+"$s_bspguy_map_source" "5"
+}
+{
+"model" "*17"
+"target" "rampdoor2"
+"rendercolor" "0 0 0"
+"wait" "-1"
+"sounds" "9"
+"speed" "5"
+"spawnflags" "1"
+"classname" "func_button"
+"$s_bspguy_map_source" "5"
+}
+{
+"model" "*18"
+"target" "rampdoor1"
+"rendercolor" "0 0 0"
+"wait" "-1"
+"sounds" "9"
+"speed" "5"
+"spawnflags" "1"
+"classname" "func_button"
+"$s_bspguy_map_source" "5"
+}
+{
+"model" "*19"
+"lip" "6"
+"stopsnd" "1"
+"movesnd" "4"
+"targetname" "rampdoor1"
+"wait" "-1"
+"speed" "100"
+"angles" "0 90 0"
+"rendercolor" "0 0 0"
+"classname" "func_door"
+"$s_bspguy_map_source" "5"
+}
+{
+"model" "*20"
+"lip" "6"
+"stopsnd" "1"
+"movesnd" "4"
+"targetname" "rampdoor2"
+"wait" "-1"
+"speed" "100"
+"angles" "0 270 0"
+"rendercolor" "0 0 0"
+"classname" "func_door"
+"$s_bspguy_map_source" "5"
+}
+{
+"origin" "-192 -1920 1216"
+"_light" "255 255 128 200"
+"classname" "light"
+"$s_bspguy_map_source" "5"
+}
+{
+"origin" "-192 -1440 1152"
+"_light" "255 255 128 200"
+"classname" "light"
+"$s_bspguy_map_source" "5"
+}
+{
+"origin" "-288 -1920 960"
+"_light" "255 255 128 200"
+"classname" "light"
+"$s_bspguy_map_source" "5"
+}
+{
+"model" "*21"
+"skin" "-1"
+"renderamt" "255"
+"rendermode" "4"
+"rendercolor" "0 0 0"
+"classname" "func_illusionary"
+"$s_bspguy_map_source" "5"
+}
+{
+"model" "*22"
+"classname" "func_ladder"
+"$s_bspguy_map_source" "5"
+}
+{
+"model" "*23"
+"target" "rampdoor"
+"rendercolor" "0 0 0"
+"wait" "-1"
+"sounds" "9"
+"speed" "5"
+"spawnflags" "1"
+"classname" "func_button"
+"$s_bspguy_map_source" "5"
+}
+{
+"model" "*24"
+"rendercolor" "0 0 0"
+"classname" "func_recharge"
+"$s_bspguy_map_source" "5"
+}
+{
+"model" "*25"
+"rendercolor" "0 0 0"
+"classname" "func_healthcharger"
+"$s_bspguy_map_source" "5"
+}
+{
+"origin" "-1824 -1440 992"
+"_light" "255 255 128 200"
+"classname" "light"
+"$s_bspguy_map_source" "5"
+}
+{
+"model" "*26"
+"lip" "6"
+"stopsnd" "1"
+"movesnd" "4"
+"targetname" "rampdoor"
+"wait" "-1"
+"speed" "100"
+"angles" "-90 0 0"
+"rendercolor" "0 0 0"
+"classname" "func_door"
+"$s_bspguy_map_source" "5"
+}
+{
+"origin" "-1088 -2816 768"
+"_light" "255 255 128 200"
+"classname" "light"
+"$s_bspguy_map_source" "5"
+}
+{
+"model" "*27"
+"rendermode" "4"
+"renderamt" "255"
+"rendercolor" "0 0 0"
+"classname" "func_wall"
+"$s_bspguy_map_source" "5"
+}
+{
+"origin" "-1536 -2816 704"
+"_light" "255 255 128 200"
+"classname" "light"
+"$s_bspguy_map_source" "5"
+}
+{
+"model" "*28"
+"health" "345"
+"renderamt" "55"
+"rendermode" "2"
+"rendercolor" "0 0 0"
+"classname" "func_breakable"
+"$s_bspguy_map_source" "5"
+}
+{
+"origin" "-2816 -1920 1216"
+"_light" "255 255 128 200"
+"angles" "0 0 0"
+"classname" "light_environment"
+"$s_bspguy_map_source" "5"
+}
+{
+"origin" "-1024 -1984 960"
+"netname" "Monster"
+"angles" "0 0 0"
+"rendercolor" "0 0 0"
+"spawnflags" "2"
+"classname" "monster_bigmomma"
+"$s_bspguy_map_source" "5"
+}
+{
+"origin" "-1312 -1984 960"
+"netname" "Monster"
+"angles" "0 0 0"
+"rendercolor" "0 0 0"
+"spawnflags" "2"
+"classname" "monster_bigmomma"
+"$s_bspguy_map_source" "5"
+}
+{
+"origin" "-288 -1728 960"
+"netname" "Monster"
+"angles" "0 0 0"
+"rendercolor" "0 0 0"
+"classname" "monster_alien_slave"
+"$s_bspguy_map_source" "5"
+}
+{
+"origin" "-288 -1632 1024"
+"netname" "Monster"
+"angles" "0 0 0"
+"rendercolor" "0 0 0"
+"classname" "monster_alien_slave"
+"$s_bspguy_map_source" "5"
+}
+{
+"origin" "-288 -1536 992"
+"netname" "Monster"
+"angles" "0 0 0"
+"rendercolor" "0 0 0"
+"classname" "monster_alien_slave"
+"$s_bspguy_map_source" "5"
+}
+{
+"origin" "-96 -1920 1152"
+"netname" "Monster"
+"angles" "0 0 0"
+"rendercolor" "0 0 0"
+"classname" "monster_alien_slave"
+"$s_bspguy_map_source" "5"
+}
+{
+"origin" "-736 -2432 1152"
+"netname" "Monster"
+"angles" "0 0 0"
+"rendercolor" "0 0 0"
+"classname" "monster_alien_slave"
+"$s_bspguy_map_source" "5"
+}
+{
+"origin" "-640 -2432 1152"
+"netname" "Monster"
+"angles" "0 0 0"
+"rendercolor" "0 0 0"
+"classname" "monster_alien_slave"
+"$s_bspguy_map_source" "5"
+}
+{
+"origin" "-576 -2304 1152"
+"netname" "Monster"
+"angles" "0 0 0"
+"rendercolor" "0 0 0"
+"classname" "monster_alien_grunt"
+"$s_bspguy_map_source" "5"
+}
+{
+"origin" "-1568 -2304 1120"
+"netname" "Monster"
+"angles" "0 0 0"
+"rendercolor" "0 0 0"
+"spawnflags" "2"
+"classname" "monster_alien_grunt"
+"$s_bspguy_map_source" "5"
+}
+{
+"origin" "-608 -1504 960"
+"netname" "Monster"
+"angles" "0 0 0"
+"rendercolor" "0 0 0"
+"spawnflags" "2"
+"classname" "monster_houndeye"
+"$s_bspguy_map_source" "5"
+}
+{
+"origin" "-544 -1568 960"
+"netname" "Monster"
+"angles" "0 0 0"
+"rendercolor" "0 0 0"
+"spawnflags" "2"
+"classname" "monster_houndeye"
+"$s_bspguy_map_source" "5"
+}
+{
+"origin" "-640 -1600 960"
+"netname" "Monster"
+"angles" "0 0 0"
+"rendercolor" "0 0 0"
+"spawnflags" "2"
+"classname" "monster_houndeye"
+"$s_bspguy_map_source" "5"
+}
+{
+"origin" "-544 -1632 928"
+"netname" "Monster"
+"angles" "0 0 0"
+"rendercolor" "0 0 0"
+"spawnflags" "2"
+"classname" "monster_houndeye"
+"$s_bspguy_map_source" "5"
+}
+{
+"origin" "-608 -1696 960"
+"netname" "Monster"
+"angles" "0 0 0"
+"rendercolor" "0 0 0"
+"spawnflags" "2"
+"classname" "monster_houndeye"
+"$s_bspguy_map_source" "5"
+}
+{
+"model" "*29"
+"target" "bspguy_mapchange"
+"$s_next_map" "6"
+"$s_bspguy_map_source" "5"
+"classname" "trigger_once"
+}
+{
+"origin" "-3584 -2368 256"
+"targetname" "5"
+"classname" "info_landmark"
+"$s_bspguy_map_source" "5"
+}
+{
+"model" "*30"
+"spawnflags" "5"
+"classname" "trigger_autosave"
+"$s_bspguy_map_source" "5"
+}
+{
+"model" "*31"
+"speed" "200"
+"height" "-512"
+"volume" "0.85"
+"stopsnd" "3"
+"movesnd" "3"
+"renderamt" "255"
+"rendermode" "4"
+"rendercolor" "0 0 0"
+"classname" "func_plat"
+"$s_bspguy_map_source" "5"
+"spawnflags" "1"
+"targetname" "plat_3"
+"fireonclosed" "plat_3_top"
+"origin" "0 0 -512"
+}
+{
+"origin" "-1472 -1856 736"
+"netname" "Monster"
+"angles" "0 0 0"
+"rendercolor" "0 0 0"
+"classname" "monster_alien_grunt"
+"$s_bspguy_map_source" "5"
+}
+{
+"model" "*32"
+"target" "choper_10"
+"classname" "trigger_once"
+"$s_bspguy_map_source" "5"
+}
+{
+"origin" "-2880 -1920 1088"
+"health" "0"
+"respawn_as_playerally" "0"
+"monstertype" "monster_apache"
+"target" "garg"
+"targetname" "choper_10"
+"m_imaxlivechildren" "5"
+"delay" "5"
+"monstercount" "1"
+"angles" "0 0 0"
+"classname" "monstermaker"
+"$s_bspguy_map_source" "5"
+}
+{
+"origin" "-2816 -2240 896"
+"monstertype" "monster_gargantua"
+"health" "0"
+"targetname" "garg"
+"m_imaxlivechildren" "5"
+"delay" "5"
+"monstercount" "1"
+"angles" "0 0 0"
+"classname" "monstermaker"
+"$s_bspguy_map_source" "5"
+}
+{
+"origin" "-2816 -1600 896"
+"monstertype" "monster_gargantua"
+"health" "0"
+"targetname" "garg"
+"m_imaxlivechildren" "5"
+"delay" "5"
+"monstercount" "1"
+"angles" "0 0 0"
+"classname" "monstermaker"
+"$s_bspguy_map_source" "5"
+}
+{
+"origin" "-960 -321 896"
+"angles" "0 0 0"
+"classname" "item_battery"
+"$s_bspguy_map_source" "5"
+}
+{
+"origin" "-1025 -320 896"
+"angles" "0 0 0"
+"classname" "item_battery"
+"$s_bspguy_map_source" "5"
+}
+{
+"origin" "-1088 -320 896"
+"angles" "0 0 0"
+"classname" "item_battery"
+"$s_bspguy_map_source" "5"
+}
+{
+"origin" "-1768 -1504 896"
+"angles" "0 0 0"
+"classname" "ammo_9mmbox"
+"$s_bspguy_map_source" "5"
+}
+{
+"origin" "-1765 -1464 896"
+"angles" "0 0 0"
+"classname" "ammo_ARgrenades"
+"$s_bspguy_map_source" "5"
+}
+{
+"origin" "-1802 -1467 896"
+"angles" "0 0 0"
+"classname" "ammo_ARgrenades"
+"$s_bspguy_map_source" "5"
+}
+{
+"origin" "-1836 -1465 896"
+"angles" "0 0 0"
+"classname" "ammo_ARgrenades"
+"$s_bspguy_map_source" "5"
+}
+{
+"origin" "-1858 -1464 896"
+"angles" "0 0 0"
+"classname" "ammo_ARgrenades"
+"$s_bspguy_map_source" "5"
+}
+{
+"origin" "-1882 -1461 896"
+"angles" "0 0 0"
+"classname" "ammo_ARgrenades"
+"$s_bspguy_map_source" "5"
+}
+{
+"origin" "-1785 -1433 896"
+"angles" "0 0 0"
+"classname" "ammo_ARgrenades"
+"$s_bspguy_map_source" "5"
+}
+{
+"origin" "-1807 -1426 896"
+"angles" "0 0 0"
+"classname" "ammo_ARgrenades"
+"$s_bspguy_map_source" "5"
+}
+{
+"origin" "-1841 -1426 896"
+"angles" "0 0 0"
+"classname" "ammo_ARgrenades"
+"$s_bspguy_map_source" "5"
+}
+{
+"origin" "-1874 -1430 896"
+"angles" "0 0 0"
+"classname" "ammo_ARgrenades"
+"$s_bspguy_map_source" "5"
+}
+{
+"origin" "-1759 -1431 896"
+"angles" "0 0 0"
+"classname" "ammo_ARgrenades"
+"$s_bspguy_map_source" "5"
+}
+{
+"origin" "-480 -288 928"
+"targetname" "no_11"
+"target" "bspguy_mapchange"
+"spawnflags" "1"
+"triggerstate" "0"
+"delay" "0"
+"$s_next_map" "4"
+"$s_bspguy_map_source" "5"
+"classname" "trigger_relay"
+}
+{
+"origin" "-512 -351 992"
+"angles" "0 180 0"
+"targetname" "4_9"
+"classname" "info_landmark"
+"$s_bspguy_map_source" "5"
+}
+{
+"model" "*33"
+"angles" "0 90 0"
+"targetname" "9900"
+"lip" "6"
+"wait" "-1"
+"speed" "100"
+"rendercolor" "0 0 0"
+"classname" "func_door"
+"$s_bspguy_map_source" "5"
+}
+{
+"origin" "-584 -360 936"
+"angles" "0 180 0"
+"classname" "info_player_deathmatch"
+"$s_bspguy_map_source" "5"
+"targetname" "section5_spawns"
+}
+{
+"origin" "-1056 -2848 768"
+"targetname" "rampdoor"
+"target" "cam"
+"deceleration" "500"
+"acceleration" "500"
+"wait" "3"
+"spawnflags" "268"
+"classname" "trigger_camera"
+"$s_bspguy_map_source" "5"
+}
+{
+"origin" "-1183 -2793 665"
+"targetname" "cam"
+"classname" "info_target"
+"$s_bspguy_map_source" "5"
+}
+{
+"origin" "-1600 -1472 1152"
+"netname" "Monster"
+"rendercolor" "0 0 0"
+"classname" "monster_alien_grunt"
+"$s_bspguy_map_source" "5"
+}
+{
+"origin" "896 -2593 320"
+"targetname" "5_12"
+"classname" "info_landmark"
+"$s_bspguy_map_source" "6"
+}
+{
+"model" "*1"
+"targetname" "blahed1"
+"rendercolor" "0 0 0"
+"classname" "func_wall_toggle"
+"$s_bspguy_map_source" "6"
+}
+{
+"origin" "832 -2752 256"
+"end" "25"
+"text4" "20"
+"text3" "15"
+"text2" "10"
+"text1" "5"
+"targetname" "end_mm"
+"blahed1" "5"
+"classname" "multi_manager"
+"$s_bspguy_map_source" "6"
+"end_game" "28"
+}
+{
+"model" "*2"
+"target" "end_mm"
+"classname" "trigger_once"
+"$s_bspguy_map_source" "6"
+}
+{
+"origin" "896 -2624 256"
+"angles" "0 180 0"
+"classname" "info_player_deathmatch"
+"$s_bspguy_map_source" "6"
+}
+{
+"origin" "833 -2689 256"
+"message" "music/smfcurrf.wav"
+"targetname" "end_mm"
+"pitchstart" "100"
+"pitch" "100"
+"health" "10"
+"spawnflags" "49"
+"classname" "ambient_generic"
+"$s_bspguy_map_source" "6"
+}
+{
+"origin" "832 -2496 256"
+"effect" "1"
+"message" "Sound, and model replacments by amckern"
+"targetname" "text3"
+"channel" "1"
+"fxtime" "0.25"
+"holdtime" "5"
+"fadeout" "0.5"
+"fadein" "1.5"
+"color2" "240 110 0"
+"color" "100 100 100"
+"y" "-1"
+"x" "-1"
+"classname" "game_text"
+"$s_bspguy_map_source" "6"
+"spawnflags" "1"
+}
+{
+"origin" "831 -2433 256"
+"effect" "1"
+"message" "Please vist www.moddb.com, and www.geocities.com/amckern/ for more of amckerns awsom work"
+"targetname" "text4"
+"channel" "1"
+"fxtime" "0.25"
+"holdtime" "15"
+"fadeout" "0.5"
+"fadein" "1.5"
+"color2" "240 110 0"
+"color" "100 100 100"
+"y" "-1"
+"x" "-1"
+"classname" "game_text"
+"$s_bspguy_map_source" "6"
+"spawnflags" "1"
+}
+{
+"origin" "831 -2560 256"
+"effect" "1"
+"message" "Easter Egg by amckern"
+"targetname" "text2"
+"channel" "1"
+"fxtime" "0.25"
+"holdtime" "5"
+"fadeout" "0.5"
+"fadein" "1.5"
+"color2" "240 110 0"
+"color" "100 100 100"
+"y" "-1"
+"x" "-1"
+"classname" "game_text"
+"$s_bspguy_map_source" "6"
+"spawnflags" "1"
+}
+{
+"origin" "833 -2624 256"
+"effect" "1"
+"message" "By amckern"
+"targetname" "text1"
+"channel" "1"
+"fxtime" "0.25"
+"holdtime" "5"
+"fadeout" "0.5"
+"fadein" "1.5"
+"color2" "240 110 0"
+"color" "100 100 100"
+"y" "-1"
+"x" "-1"
+"classname" "game_text"
+"$s_bspguy_map_source" "6"
+"spawnflags" "1"
+}
+{
+"origin" "897 -2433 256"
+"channel" "1"
+"fxtime" "0.25"
+"holdtime" "1.2"
+"fadeout" "0.5"
+"fadein" "1.5"
+"color2" "240 110 0"
+"color" "100 100 100"
+"y" "-1"
+"x" "-1"
+"message" "the game is now over, please press esc..."
+"targetname" "end"
+"classname" "game_text"
+"$s_bspguy_map_source" "6"
+"spawnflags" "1"
+}
+{
+"origin" "-64 64 0"
+"targetname" "bspguy_info"
+"$s_noscript" "no"
+"$s_version" "bspguy v3"
+"classname" "info_target"
+"$s_map0" "1"
+"$s_map1" "2"
+"$s_map2" "3"
+"$s_map3" "4"
+"$s_map4" "5"
+"$s_map5" "6"
+}
+{
+"origin" "-64 64 10"
+"targetname" "bspguy_info_1"
+"$v_min" "-4352 -2944 -2432"
+"$v_max" "-640 0 -256"
+"$v_offset" "-1088 -960 -768"
+"classname" "info_target"
+}
+{
+"origin" "-64 64 20"
+"targetname" "bspguy_info_2"
+"$v_min" "0 -2944 -2432"
+"$v_max" "4032 -768 0"
+"$v_offset" "3712 -1216 -896"
+"classname" "info_target"
+}
+{
+"origin" "-64 64 30"
+"targetname" "bspguy_info_3"
+"$v_min" "-4352 0 -2432"
+"$v_max" "-1024 1088 -960"
+"$v_offset" "-1472 576 -1088"
+"classname" "info_target"
+}
+{
+"origin" "-64 64 40"
+"targetname" "bspguy_info_4"
+"$v_min" "0 0 -2432"
+"$v_max" "1984 1664 -1024"
+"$v_offset" "960 1088 -1600"
+"classname" "info_target"
+}
+{
+"origin" "-64 64 50"
+"targetname" "bspguy_info_5"
+"$v_min" "-4352 -2944 0"
+"$v_max" "0 -192 1344"
+"$v_offset" "-704 64 896"
+"classname" "info_target"
+}
+{
+"origin" "-64 64 60"
+"targetname" "bspguy_info_6"
+"$v_min" "0 -2944 0"
+"$v_max" "1024 -2240 640"
+"$v_offset" "768 -2688 384"
+"classname" "info_target"
+}
+{
+"target" "bspguy_mapload"
+"$s_next_map" "4"
+"classname" "info_teleport_destination"
+"origin" "928 1184 -1856"
+"targetname" "bspguy_tele_4"
+"spawnflags" "32"
+"teleport_cooldown" "0"
+}
+{
+"model" "*144"
+"target" "bspguy_tele_4_end"
+"$s_next_map" "5"
+"$s_bspguy_map_source" "4"
+"classname" "trigger_teleport"
+"origin" "-704 -320 896"
+"targetname" "bspguy_nodelete"
+"spawnflags" "896"
+"teleport_cooldown" "0"
+}
+{
+"classname" "info_teleport_destination"
+"origin" "1599 256 -1792"
+"targetname" "bspguy_tele_4_end"
+"spawnflags" "32"
+"target" "bspguy"
+"$s_bspguy_rotate" "180"
+"teleport_cooldown" "0"
+}
+{
+"classname" "info_teleport_destination"
+"origin" "-704 -320 896"
+"targetname" "bspguy_tele_5"
+"spawnflags" "32"
+"target" "bspguy"
+"$s_bspguy_load" "5"
+"$s_bspguy_rotate" "180"
+"teleport_cooldown" "0"
+}
+{
+"model" "*146"
+"origin" "-1500 835 -1280"
+"classname" "trigger_teleport"
+"delay" "0"
+"target" "bspguy_tele_2_end"
+"targetname" "bspguy_nodelete"
+"spawnflags" "896"
+"teleport_cooldown" "0"
+}
+{
+"model" "*145"
+"origin" "1344 -2585.5 -896"
+"classname" "trigger_teleport"
+"target" "bspguy_tele_3"
+"spawnflags" "896"
+"targetname" "bspguy_nodelete"
+"teleport_cooldown" "0"
+}
+{
+"origin" "-1728 614.5 -1280"
+"classname" "info_teleport_destination"
+"targetname" "bspguy_tele_3"
+"spawnflags" "32"
+"target" "bspguy"
+"$s_bspguy_load" "3"
+"teleport_cooldown" "0"
+}
+{
+"origin" "1439 -2365 -896"
+"classname" "info_teleport_destination"
+"targetname" "bspguy_tele_2_end"
+"teleport_cooldown" "0"
+}
+{
+"model" "*147"
+"origin" "-2432 -2720 -640"
+"classname" "trigger_teleport"
+"targetname" "bspguy_nodelete"
+"target" "bspguy_tele_2"
+"spawnflags" "912"
+"teleport_cooldown" "0"
+}
+{
+"model" "*148"
+"origin" "3808 -1344 -576"
+"classname" "trigger_teleport"
+"targetname" "bspguy_nodelete"
+"spawnflags" "896"
+"target" "bspguy_tele_1"
+"teleport_cooldown" "0"
+}
+{
+"origin" "3744 -1344 -576"
+"classname" "info_teleport_destination"
+"targetname" "bspguy_tele_2"
+"target" "bspguy"
+"spawnflags" "32"
+"$s_bspguy_load" "2"
+"$s_bspguy_rotate" "270"
+"$s_bspguy_trigger" "bspguy_equip_2#1"
+"teleport_cooldown" "0"
+}
+{
+"origin" "-2432 -2720 -640"
+"classname" "info_teleport_destination"
+"targetname" "bspguy_tele_1"
+"$s_bspguy_rotate" "90"
+"target" "bspguy"
+"spawnflags" "32"
+"teleport_cooldown" "0"
+}
+{
+"origin" "-833 -1119 -704"
+"angles" "0 180 0"
+"classname" "info_player_deathmatch"
+"$s_bspguy_map_source" "1"
+"targetname" "section1_spawns"
+}
+{
+"origin" "-833 -1070 -704"
+"angles" "0 180 0"
+"classname" "info_player_deathmatch"
+"$s_bspguy_map_source" "1"
+"targetname" "section1_spawns"
+}
+{
+"origin" "-833 -978 -704"
+"angles" "0 180 0"
+"classname" "info_player_deathmatch"
+"$s_bspguy_map_source" "1"
+"targetname" "section1_spawns"
+}
+{
+"origin" "-833 -933 -704"
+"angles" "0 180 0"
+"classname" "info_player_deathmatch"
+"$s_bspguy_map_source" "1"
+"targetname" "section1_spawns"
+}
+{
+"origin" "-883 -1119 -704"
+"angles" "0 180 0"
+"classname" "info_player_deathmatch"
+"$s_bspguy_map_source" "1"
+"targetname" "section1_spawns"
+}
+{
+"origin" "-883 -1071 -704"
+"angles" "0 180 0"
+"classname" "info_player_deathmatch"
+"$s_bspguy_map_source" "1"
+"targetname" "section1_spawns"
+}
+{
+"origin" "-883 -1024 -704"
+"angles" "0 180 0"
+"classname" "info_player_deathmatch"
+"$s_bspguy_map_source" "1"
+"targetname" "section1_spawns"
+}
+{
+"origin" "-883 -977 -704"
+"angles" "0 180 0"
+"classname" "info_player_deathmatch"
+"$s_bspguy_map_source" "1"
+"targetname" "section1_spawns"
+}
+{
+"origin" "-883 -928 -704"
+"angles" "0 180 0"
+"classname" "info_player_deathmatch"
+"$s_bspguy_map_source" "1"
+"targetname" "section1_spawns"
+}
+{
+"origin" "3804 -1259 -512"
+"angles" "0 180 0"
+"classname" "info_player_deathmatch"
+"$s_bspguy_map_source" "2"
+"targetname" "section2_spawns"
+}
+{
+"origin" "3804 -1303 -512"
+"angles" "0 180 0"
+"classname" "info_player_deathmatch"
+"$s_bspguy_map_source" "2"
+"targetname" "section2_spawns"
+}
+{
+"origin" "3804 -1345 -512"
+"angles" "0 180 0"
+"classname" "info_player_deathmatch"
+"$s_bspguy_map_source" "2"
+"targetname" "section2_spawns"
+}
+{
+"origin" "3804 -1392 -512"
+"angles" "0 180 0"
+"classname" "info_player_deathmatch"
+"$s_bspguy_map_source" "2"
+"targetname" "section2_spawns"
+}
+{
+"origin" "3804 -1435 -512"
+"angles" "0 180 0"
+"classname" "info_player_deathmatch"
+"$s_bspguy_map_source" "2"
+"targetname" "section2_spawns"
+}
+{
+"origin" "3804 -1478 -512"
+"angles" "0 180 0"
+"classname" "info_player_deathmatch"
+"$s_bspguy_map_source" "2"
+"targetname" "section2_spawns"
+}
+{
+"origin" "3708 -1417 -508"
+"classname" "trigger_relay"
+"targetname" "bspguy_start_2"
+"spawnflags" "1"
+"killtarget" "section1_spawns"
+}
+{
+"origin" "-1768 832 -1240"
+"classname" "info_player_deathmatch"
+"$s_bspguy_map_source" "3"
+"angles" "0 -90 0"
+"targetname" "section3_spawns"
+}
+{
+"origin" "-1720 832 -1240"
+"classname" "info_player_deathmatch"
+"$s_bspguy_map_source" "3"
+"angles" "0 -90 0"
+"targetname" "section3_spawns"
+}
+{
+"origin" "-1816 832 -1240"
+"classname" "info_player_deathmatch"
+"$s_bspguy_map_source" "3"
+"angles" "0 -90 0"
+"targetname" "section3_spawns"
+}
+{
+"origin" "-1720 880 -1240"
+"classname" "info_player_deathmatch"
+"$s_bspguy_map_source" "3"
+"angles" "0 -90 0"
+"targetname" "section3_spawns"
+}
+{
+"origin" "-1768 880 -1240"
+"classname" "info_player_deathmatch"
+"$s_bspguy_map_source" "3"
+"angles" "0 -90 0"
+"targetname" "section3_spawns"
+}
+{
+"origin" "-1816 880 -1240"
+"classname" "info_player_deathmatch"
+"$s_bspguy_map_source" "3"
+"angles" "0 -90 0"
+"targetname" "section3_spawns"
+}
+{
+"origin" "-1720 928 -1240"
+"classname" "info_player_deathmatch"
+"$s_bspguy_map_source" "3"
+"angles" "0 -90 0"
+"targetname" "section3_spawns"
+}
+{
+"origin" "-1768 928 -1240"
+"classname" "info_player_deathmatch"
+"$s_bspguy_map_source" "3"
+"angles" "0 -90 0"
+"targetname" "section3_spawns"
+}
+{
+"origin" "-1816 928 -1240"
+"classname" "info_player_deathmatch"
+"$s_bspguy_map_source" "3"
+"angles" "0 -90 0"
+"targetname" "section3_spawns"
+}
+{
+"origin" "840 1144 -1816"
+"classname" "info_player_deathmatch"
+"$s_bspguy_map_source" "4"
+"angles" "0 -90 0"
+"targetname" "section4_spawns"
+}
+{
+"origin" "792 1144 -1816"
+"classname" "info_player_deathmatch"
+"$s_bspguy_map_source" "4"
+"angles" "0 -90 0"
+"targetname" "section4_spawns"
+}
+{
+"origin" "888 1192 -1816"
+"classname" "info_player_deathmatch"
+"$s_bspguy_map_source" "4"
+"angles" "0 -90 0"
+"targetname" "section4_spawns"
+}
+{
+"origin" "840 1192 -1816"
+"classname" "info_player_deathmatch"
+"$s_bspguy_map_source" "4"
+"angles" "0 -90 0"
+"targetname" "section4_spawns"
+}
+{
+"origin" "792 1192 -1816"
+"classname" "info_player_deathmatch"
+"$s_bspguy_map_source" "4"
+"angles" "0 -90 0"
+"targetname" "section4_spawns"
+}
+{
+"origin" "-584 -320 936"
+"angles" "0 180 0"
+"classname" "info_player_deathmatch"
+"$s_bspguy_map_source" "5"
+"targetname" "section5_spawns"
+}
+{
+"origin" "-584 -280 936"
+"angles" "0 180 0"
+"classname" "info_player_deathmatch"
+"$s_bspguy_map_source" "5"
+"targetname" "section5_spawns"
+}
+{
+"origin" "-624 -360 936"
+"angles" "0 180 0"
+"classname" "info_player_deathmatch"
+"$s_bspguy_map_source" "5"
+"targetname" "section5_spawns"
+}
+{
+"origin" "-624 -320 936"
+"angles" "0 180 0"
+"classname" "info_player_deathmatch"
+"$s_bspguy_map_source" "5"
+"targetname" "section5_spawns"
+}
+{
+"origin" "-624 -280 936"
+"angles" "0 180 0"
+"classname" "info_player_deathmatch"
+"$s_bspguy_map_source" "5"
+"targetname" "section5_spawns"
+}
+{
+"origin" "-1824 688 -1192"
+"classname" "trigger_relay"
+"targetname" "bspguy_start_3"
+"killtarget" "section2_spawns"
+}
+{
+"origin" "832 1048 -1784"
+"classname" "trigger_relay"
+"targetname" "bspguy_start_4"
+"killtarget" "section3_spawns"
+}
+{
+"origin" "-680 -336 984"
+"classname" "trigger_relay"
+"targetname" "bspguy_start_5"
+"killtarget" "section4_spawns"
+}
+{
+"origin" "896 -2696 256"
+"angles" "0 0 0"
+"classname" "trigger_relay"
+"targetname" "bspguy_start_6"
+"killtarget" "section5_spawns"
+}
+{
+"origin" "896 -2560 256"
+"angles" "0 180 0"
+"classname" "info_player_deathmatch"
+"$s_bspguy_map_source" "6"
+}
+{
+"origin" "896 -2496 256"
+"angles" "0 180 0"
+"classname" "info_player_deathmatch"
+"$s_bspguy_map_source" "6"
+}
+{
+"origin" "896 -2680 256"
+"angles" "0 180 0"
+"classname" "info_player_deathmatch"
+"$s_bspguy_map_source" "6"
+}
+{
+"origin" "896 -2744 256"
+"angles" "0 180 0"
+"classname" "info_player_deathmatch"
+"$s_bspguy_map_source" "6"
+}
+{
+"origin" "896 -2440 256"
+"angles" "0 180 0"
+"classname" "info_player_deathmatch"
+"$s_bspguy_map_source" "6"
+}
+{
+"origin" "832 -2688 344"
+"classname" "game_end"
+"$s_bspguy_map_source" "6"
+"targetname" "end_game"
+}
+{
+"origin" "3704 -1456 -512"
+"classname" "bspguy_equip"
+"targetname" "bspguy_equip_2"
+"weapon_shotgun" "30"
+"weapon_mp5" "200"
+"weapon_357" "0"
+"weapon_crossbow" "0"
+"weapon_hornetgun" "100"
+"weapon_rpg" "5"
+"weapon_gauss" "40"
+"weapon_egon" "0"
+"weapon_snark" "15"
+"weapon_handgrenade" "5"
+"weapon_tripmine" "5"
+"weapon_satchel" "5"
+}
+{
+"origin" "152 -1472 -832"
+"classname" "trigger_relay"
+"$s_bspguy_map_source" "2"
+"targetname" "plat_1_top"
+"delay" "3"
+"triggerstate" "2"
+"target" "plat_1"
+}
+{
+"model" "*150"
+"origin" "336 -1480 -824"
+"classname" "trigger_once"
+"target" "plat_1"
+"wait" "10"
+"$s_bspguy_map_source" "2"
+}
+{
+"origin" "1864 -2368 -768"
+"_light" "255 255 128 200"
+"classname" "trigger_relay"
+"$s_bspguy_map_source" "2"
+"targetname" "plat_2_top"
+"target" "plat_2"
+"triggerstate" "2"
+"delay" "2"
+}
+{
+"model" "*151"
+"origin" "1616 -2376 -2232"
+"classname" "trigger_multiple"
+"target" "plat_2_top"
+"$s_bspguy_map_source" "2"
+}
+{
+"origin" "-2112 -1160 -1472"
+"delay" "2"
+"spawnflags" "8"
+"classname" "trigger_relay"
+"$s_bspguy_map_source" "1"
+"targetname" "plat_0_top"
+"target" "plat_0"
+"triggerstate" "2"
+}
+{
+"model" "*131"
+"target" "plat_0_top"
+"classname" "trigger_multiple"
+"$s_bspguy_map_source" "1"
+"origin" "0 0 -320"
+"spawnflags" "16"
+}
+{
+"origin" "-3816 -1920 696"
+"classname" "trigger_relay"
+"$s_bspguy_map_source" "5"
+"targetname" "plat_3_top"
+"target" "plat_3"
+"delay" "2"
+"triggerstate" "2"
+}
+{
+"model" "*152"
+"origin" "-3608 -1936 712"
+"classname" "trigger_multiple"
+"spawnflags" "16"
+"target" "plat_3"
+"$s_bspguy_map_source" "5"
+}
+{
+"model" "*29"
+"target" "endmaptele"
+"classname" "trigger_teleport"
+"delay" "0.1"
+}
+{
+"origin" "844.279968 -2624 256"
+"angles" "0 180 0"
+"classname" "info_teleport_destination"
+"target" "endmaptele"
+}
