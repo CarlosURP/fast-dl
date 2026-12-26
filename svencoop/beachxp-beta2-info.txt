@@ -1,0 +1,84 @@
+Half-Life - SvenCo-op - Beach Experience Beta 2
+==============================================
+
+Title                   : Beach Experience Beta 2
+Author Info             : Mystic_MDT (mysticmdt@hotmail.com)
+WWW-URL                 : http://www.mysticmdt.hlgaming.com
+
+==============================================
+Don't expect anything history correct in this map (enemys, weapons), it's just a map for fun!
+
+Description             : 
+
+GOALS: 
+
+-DESTROY THE BUNKER DOOR
+-CAPTURE THE FLAG
+-DESTROY THE ANTI-AIRCRAFT FLAK CANNONS
+-LOCATE AND STEAL ANY SECRET DOCUMENT
+-STEAL THE WAR DOCUMENTS
+-TRANSMIT THE WAR DOCUMENTS
+-LOCATE EXIT AND PROCEED TO THE SURFACE
+
+=================================================
+
+Tips:
+
+-To Capture the flag you must destroy the first ANTI-AIRCRAFT CANNON, 
+ after that you will respawn in the same area of the flag.
+
+-Demoman satchel's or any grenade from a class will bounce of 
+ ANTI-AIRCRAFT CANNON's and MG42 guns.
+
+-There is a way to trow satchel or grenades close under the AA guns. To do this
+ you must get close to the AA gun and trow satchel's or grenade's over the ground. 
+
+=================================================
+
+------Install Instructions------------------
+
+Extract beachxpbeta2.zip in your half-life directory.
+
+--------------------------------------------
+
+-Axis flags textures by Firestorm. (firestorm@projectguilty.com or jeepee@quicknet.nl)
+-Axis Modelskins and few sign textures by MysticMDT
+
+--------------------------------------------
+Scoped Colt M16A2 with M203:
+
+Base Model, Scope Model - Ironclad
+Stock,forearm model - Galen
+M203 Model - M|N|ON
+Skin - Galen
+Scope Skin - SixShooter
+Compiling, making it look like a normal cs right hand :P - Hitman
+Converted by Dutchtux 
+----------------------------------------------
+Credits for textures and models:
+
+-Christopher Buecheler
+-Kevin Johnstone
+-Cayle George
+-Valve/Xurn
+-Minion/Sixshooter/Dutchtux
+-TriggaHappy
+
+----------------------------------------------
+Sites to have a look at:
+
+http://www.mysticmdt.hlgaming.com  (mysticmdt's personal site)
+
+http://www.hlgaming.com (Great half-life fansite with news,downloads,interviews and more)
+
+http://www.svencoop.com (Official Svencoop site)
+
+
+------Copyright-Permissions-------------
+
+Authors MAY NOT use this map as base to build additional maps. 
+
+You MUST NOT distribute this map UNLESS you INCLUDE THIS FILE WITH
+NO MODIFICATIONS!!!. If you don't co-operate, then DON'T DISTRIBUTE
+IT IN ANY FORM!!.
+

@@ -1,0 +1,5 @@
+
+"hgrunt/gr_die1.wav" "killing_combine/hgrunt/die1.wav"
+"hgrunt/gr_die2.wav" "killing_combine/hgrunt/die2.wav"
+"hgrunt/gr_die3.wav" "killing_combine/hgrunt/die3.wav"
+

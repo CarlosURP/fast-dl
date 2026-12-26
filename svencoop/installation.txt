@@ -1,0 +1,1 @@
+put these folders to svencoop_addon folder

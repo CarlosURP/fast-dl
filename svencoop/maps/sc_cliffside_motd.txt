@@ -1,0 +1,29 @@
+Map   : sc_cliffside
+By    : DutchTux
+Email : dutchtux@planet.nl
+--------------------------------------------------
+Description:
+
+Well this map looks like osprey(that is created by sniper).
+The only thing that you must do is destroy the osprey.
+
+
+Max players:2 to 8 players
+
+
+
+
+
+--------------------------------------------------
+Secrets:
+--------------------------------------------------
+Well up the spawn room is a ventaltion system it's in the middle.
+You need 3 poeple(or 2) to get there.There's a usefull weapon.
+
+There is a RPG on the sniper room.
+
+
+--------------------------------------------------
+Note:In the room with explosives there is a old charger.
+     You can't use the charger if you use it,it will explode and you'll be dead.
+     You can use it for newbie's or people that didn't read this file.
