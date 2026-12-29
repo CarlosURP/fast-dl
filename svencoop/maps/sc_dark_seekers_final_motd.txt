@@ -1,0 +1,16 @@
+
+
+sc_dark_seekers
+
+Mission Objectives:
+
+1-Find the warehouse.
+
+2-Find a way through the warehouse to the maintenance room.
+
+3-Find a way into the power station.
+
+4-Turn on generator to light the city.
+
+5-Make your way to the subway.
+====================================================

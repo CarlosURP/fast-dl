@@ -1,0 +1,40 @@
+                                    *****************
+                                        Dark Land
+                                    *****************
+
+ 
+Map by cyberdaemon
+
+
+  
+  Map name : Dark Land   |
+  BSP name : DarkLand.bsp     |
+  Mapper   : Cyberdaemon        |
+  contact  : cyberdaemon@hot.ee |
+
+
+  Story:
+
+You are a soldier fighting an invading ork army.Try your best to bush them back , but be aware 
+they are not an easy task.Expect many ambushes , snipers , crossfire and well placed trenches.
+The enemy is brutal , dark and ugly.They will not take prisoners.If you fail , your dead.
+So be careful.Out...
+
+  Mission Objectives:
+
+- Make your way to the enemy underground base
+- Destroy theyr breeding hive
+- Escape
+
+
+  Notes:
+-Take cover , do not run over fields without taking down most of the active enemies
+-In some areas , enemy respawns in time so be aware what wait behind the wall of trees
+-Dont forget to look around , you may find some nice stuff for your journey
+
+
+textures by:
+Cyberdaemon (made few) , mostly Day of Defeat and Neil Manke (They Hunger) 
+
+Special thanks to:
+Neil Manke and Day of Defeat team.

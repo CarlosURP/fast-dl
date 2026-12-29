@@ -1,0 +1,55 @@
+sc_dark_Seekers                        
+======================================================
+Map author:--------------------goanna
+
+======================================================
+Beta testers:
+## Fall
+## Stoked
+## CoZmicShReddeR
+## MegaPatron
+## BioHazrd
+## TheOneT.L.
+## Coritora
+## Stealth-unit
+## A special thanks to Chris1808
+======================================================
+Texture credits:
+Textures used from these .wads:
+## Half-Life.wad-------------by Valve
+## Liquids.wad---------------by Valve
+## ZHLT.wad------------------by Valve
+## Dt_nyc_firstbatch.wad-----by Mighty Pete
+## Dethtex_quakerally.wad----by Schwenz
+## Maggot1-2.wad-------------by unDuLe
+## Gloom2.wad----------------by Dethtex
+## NEIM2---------------------by Neil Manke
+## NEILM4--------------------by Neil Manke
+## NEILM5--------------------by Neil Manke
+## Various textures---------- from Michalkotek.com
+=====================================================
+Model Credits:
+## Birkin-------------------------by -Rusty-
+## OMFG_rusty---------------------by -Rusty-
+## Civilian-----------------------by -Rusty-
+## Jake---------------------------by -Rusty-
+## Marvin-------------------------by -Rusty-
+## Sam----------------------------by -Rusty-
+## Dark Seeker--------------------by -Rusty-
+## Dark Seeker Animations---------by War_Nuker (Special Thanks)
+## RE STARS player models---------by -Rusty-
+## Bug (Headcrab)
+Main model/skin--------------Ambient.Impact 
+Reskin and hack-------------_CiviliaN_SoldieR_:
+
+Weapons:
+## MP5----------------by NoveRain
+## 9mm Handgun--------? Hacked by blindeye, skeleton by Neo
+## Shotgun:
+HD Shotgun Model..................................VALVe/GearBox
+SD Version of the HD Shotgun Model................Besli
+SD OpFor Arms.....................................Ambient.Impact
+SD HEV Arms.......................................Ambient.Impact
+Reskin Source of SPAS-12..........................Darkkiz
+============================================================
+============================================================

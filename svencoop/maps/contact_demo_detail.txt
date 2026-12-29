@@ -1,0 +1,114 @@
+-0OUT_RK3    detail/contact/fels1     2.0    2.0
+-1OUT_RK3    detail/contact/fels1     2.0    2.0
+-2OUT_RK3    detail/contact/fels1     2.0    2.0
+-3OUT_RK3    detail/contact/fels1     2.0    2.0
+-4OUT_RK3    detail/contact/fels1     2.0    2.0
+OUT_RK3     detail/contact/fels1     2.0    2.0
+-0OUT_RK4    detail/contact/fels1     2.0    2.0
+-1OUT_RK4    detail/contact/fels1     2.0    2.0
+-2OUT_RK4    detail/contact/fels1     2.0    2.0
+-3OUT_RK4    detail/contact/fels1     2.0    2.0
+-0OUT_RK5    detail/contact/fels1     2.0    2.0
+-1OUT_RK5    detail/contact/fels1     2.0    2.0
+-2OUT_RK5    detail/contact/fels1     2.0    2.0
+-3OUT_RK5    detail/contact/fels1     2.0    2.0
+
+OUT_WALL7A    detail/contact/wand1     1.0    1.0
+OUT_WALL1A    detail/contact/wand1     1.0    1.0
+OUT_WALL1B    detail/contact/wand1     1.0    1.0
+OUT_WALL1C    detail/contact/wand1     1.0    1.0
+OUT_WALL1D    detail/contact/wand1     1.0    1.0
+
+OUT_WALL4A    detail/contact/wand4     1.0    1.0
+OUT_PAVE1  detail/contact/beton1     2.0    2.0
+
+OUT_WALL6B  detail/contact/beton1     2.0    2.0
+
+C3A2_DR1      detail/contact/metal     2.0    2.0
+
+
+
+OUT_SND2      detail/contact/boden1     2.0    2.0
+OUT_SND2C      detail/contact/boden1     2.0    2.0
+
+
+LAB1_W1A      detail/contact/wand3     2.0    2.0
+LAB1_W3      detail/contact/wand3     2.0    2.0
+LAB1_COMP9E2  detail/contact/wand3     2.0    2.0
+LAB1_GDPNL5  detail/contact/wand3     2.0    2.0
+LAB1_W8A2  detail/contact/wand3     2.0    2.0
+
+LAB1_W4B      detail/contact/metal     2.0    2.0
+
+TNNL_FLR4C      detail/contact/beton1     2.0    2.0
+TNNL_W12A      detail/contact/wand5     1.0    1.0
+TNNL_W5      detail/contact/wand3     1.0    1.0
+
+
+CRATE09  detail/contact/box     1.0    1.0
+CRATE09C  detail/contact/box     1.0    1.0
+CRATE13  detail/contact/holz     2.0    2.0
+CRATE25  detail/contact/holz     2.0    2.0
+CRATE12  detail/contact/holz     2.0    2.0
+
+
+Crete4_FLR03  detail/contact/wand3     2.0    2.0
+
+DUCT_FLR02  detail/contact/metal     2.0    2.0
+
+TNNL_SWR2  detail/contact/mauer1     2.0    2.0
+TNNL_FLR4  detail/contact/mauer1     2.0    2.0
+
+OUT_WD  detail/contact/holz     1.0    1.0
+
+{TENSION6      detail/contact/metal     2.0    2.0
+{FENCE      detail/contact/metal     2.0    2.0
+{RAZOR2      detail/contact/metal     2.0    2.0
+{RAIL2      detail/contact/metal     2.0    2.0
+{OUT_NET1B      detail/contact/metal     2.0    2.0
+{DUCT_VNT2      detail/contact/metal     2.0    2.0
+{GRATE4A      detail/contact/metal     2.0    2.0
+{GRATESTEP3      detail/contact/metal     2.0    2.0
+{LADDER2      detail/contact/metal     2.0    2.0
+{LADDER3B      detail/contact/metal     2.0    2.0
+
+
+CRETE1_WALL01      detail/contact/beton1     2.0    2.0
+CRETE3_WALL01      detail/contact/beton1     2.0    2.0
+
+
+-0C2A4_COR2  detail/contact/dach2     1.0    1.0
+-1C2A4_COR2  detail/contact/dach2     1.0    1.0
+-2C2A4_COR2  detail/contact/dach2     1.0    1.0
+
+C3A1_CRATE1  detail/contact/metal     2.0    2.0
+C3A1_CRATE2  detail/contact/metal     2.0    2.0
+C3A1_CRATE3  detail/contact/metal     2.0    2.0
+
+
+OUT_SNBAG  detail/contact/wand3     2.0    2.0
+OUT_SNBAG2  detail/contact/wand3     2.0    2.0
+OUT_SNBAGB  detail/contact/wand3     2.0    2.0
+OUT_SNBAGC  detail/contact/wand3     2.0    2.0
+
+BRDLY2_BACK1  detail/contact/metal     3.0    3.0
+BRDLY2_FRNT1  detail/contact/metal     3.0    3.0
+BRDLY2_SIDE1  detail/contact/metal     3.0    3.0
+BRDLY2_BTILE1  detail/contact/metal     1.0    3.0
+BRDLY2_TOP1  detail/contact/metal     3.0    3.0
+TANKTRAK  detail/contact/metal     3.0    3.0
+
+OUT_W8DR1  detail/contact/metal     3.0    3.0
+FIFTIES_DR5A  detail/contact/metal     3.0    3.0
+FIFTIES_DR9  detail/contact/metal     3.0    3.0
+
+C1A3FIREDR01  detail/contact/metal     3.0    3.0
+C1A3SECDR02  detail/contact/metal     3.0    3.0
+C1A0B_DR3B  detail/contact/metal     3.0    3.0
+C1A0B_DR4B  detail/contact/metal     3.0    3.0
+C1A0B_DR3  detail/contact/metal     3.0    3.0
+BABTECH_DR4  detail/contact/metal     3.0    3.0
+C1A3_DR1  detail/contact/metal     3.0    3.0
+
+FIFTIES_WALL12C  detail/contact/mauer1     3.0    3.0
+
