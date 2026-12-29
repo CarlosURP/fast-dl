@@ -1,0 +1,7 @@
+You are the security team in the eastern laboratories of Wildfalcon.
+In a result of an unknown accident, aliens attacked the facilty. 
+There is no way to save the place, just leave it behind. Some military
+units will try to stop you from leaving, you must use force.
+
+OBJECTIVE:
+- Escape from the facilty

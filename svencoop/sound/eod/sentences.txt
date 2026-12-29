@@ -1,0 +1,26 @@
+//My stuff
+MAP02_1 (p130) buzwarn buzwarn. (p98 e95) attention. proceed immediately to security chamber
+MAP02_2 (p130) buzwarn buzwarn. (p98 e95) unauthorized personnel detected, security chamber defense system activated
+MAP03_RADIOVOX1 hgrunt/clik(p120) (t40) uhh roger(e75) that sir, checking, over, clik
+MAP03_RADIOVOX2 hgrunt/clik(p120) (t40) ok, here you go, charlie, zero, six, four, niner, check that, over, clik
+MAP03_RADIOVOX3 hgrunt/clik(p120) (t40) mission is go sir, over, clik
+MAP03_RADIOVOX4 hgrunt/clik(p120) (t40) mission orders, move down, recon hostiles, zero the target, secure area, over, clik
+MAP03_RADIOVOX5 hgrunt/clik(p130) (t40) maintain radio silence sir, mission command out, clik
+SC_MAP04_1 scientist/ahfreeman, asexpected
+SC_MAP04_2 scientist/thiswillhelp
+SC_MAP04_3 scientist/holdstill
+SC_MAP04_4 scientist/alright, letstrythis
+MAP04_5 (p130) buzwarn buzwarn. (p98 e95) elevator disposal system activated
+SC_MAP04_5 scientist/okgetout
+SC_MAP06_01 scientist/cough, cough
+MAP06_3 (p130) buzwarn buzwarn. (p98 e95) attention. xeno dimensional test portal activated
+MAP06_4 (p130) buzwarn buzwarn. (p98 e95) warning. safety override violated
+MAP06_5 (p130) buzwarn buzwarn. (p98 e95) warning. xeno dimensional test portal failure
+SC_MAP08_0 scientist/c1a0_sci_stayback, c1a2_sci_3zomb
+SC_MAP08_1 scientist/sci_pain10
+SC_MAP08_2 scientist/scream04
+MAP09_01 (p98 e95) warning. fire detected. automatic door override activated
+MAP09_HG hgrunt/clik (p120) (t30) lets (p115) get!(e100) (p120) that (p115) ass!(e90) (p110) hole(e80) clik
+SC_MYSCREAM13 scientist/scream13
+SC_MYSCREAM24 scientist/scream24
+SC_MAP10_01 scientist/startle2, cough, sci_fear11

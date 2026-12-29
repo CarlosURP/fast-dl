@@ -1,0 +1,77 @@
+                   *** Enclosures Trilogy ***
+                          Made by Hezus
+  ======================================================================
+
+Useless Map info :
+------------------
+
+Title			: The Enclosures Trilogy 
+Filename		: Enclosures.zip
+Author			: Michael "Hezus" Jansen
+E-mail			: hezussupastar@hotmail.com
+Web Site		: http://www.hezussvencoop.5u.com
+Description		: A 3 Level episode for SvenCoop 2.1
+
+===============================================================================
+
+* Play Information *
+
+Game                    : Half-Life / SvenCoop
+Single Player           : Yes, but only to the 2nd map.
+Deathmatch              : no
+Difficulty Settings     : no
+New Sounds              : Yes
+New Graphics            : Yes
+Known bugs		: Old map, so there are small bugs, but no gameplay problems.
+
+===============================================================================
+
+* Construction *
+
+Base                    : New maps from scratch
+Build Time              : Almost 2 years
+Editor used          	: Valve Hammer Editor v3.4  (by Valve ofcourse)
+Other utilities         : Zoners Tools v1.5 (by Sean Cavanough)
+
+===============================================================================
+
+About the map :
+This might be my longest project ever. I started it off almost 2 years ago. The
+developement took so long due to technical problems and loss of interrest. But 
+finally I got it done.
+
+You will need more then 1 player to complete the whole trilogy. This because of 
+a 2 player puzzle in the 3rd map and the difficulty. The map covers many of the
+modern SvenCoop aspects, like shortcuts ect. 
+
+It`s a mix of walktrough and horde style. I still think the architecture is above
+average even when I haven`t updated it in a while.
+
+Have fun !
+
+
+===============================================================================
+
+Copyright Notes :
+-----------------
+
+- I`m not responsible for loss of data,limbs,houses,money,grandma`s,bad weather
+  or ANYTHING (exect fun ofcourse) when you decide use these files.
+- Other Mappers are free to use the custom textures, models, sounds and idea`s
+  of the map but you have to add the authors credits to your readme file, check
+  the Credits.
+- Feel free to put this map on custom CD`s/magazines CD`s (or DVD). A notify 
+  from the game magazine, that you are using my map would be nice ! Make sure 
+  this readme file is attached !
+- This map is 100 % FREEWARE, that means you cannot just sell it to anyone for
+  money ! If you read this and you have paid money for this, someone has screwed
+  you ;).
+- These files are Copyright of Hezus Mapping ! Publishing it with your name below
+  it is NOT allowed ! If you do this and I find out, I will tell your mum !
+  Yeah, be scared !
+
+===============================================================================
+
+* Copyright 2002 Hezus Mapping
+  www.hezussvencoop.5u.com
+

@@ -1,0 +1,27 @@
+E-Lab-orate
+By Andy Morris (UrbaNebula)
+-------------------------------------------------
+Original release date: December 19, 2018
+Sven Co-op conversion by Wayne (2022)
+-------------------------------------------------
+Story:
+
+This old lab complex was already tricky to navigate. Now, with the facility on lock down and rapidly descending into chaos, the most direct routes are blocked and you will have to find alternate ways to reach the surface.
+-------------------------------------------------
+Author's Description:
+
+My competition entry for TWHL's 20th anniversary competition.
+I figured I might spend some extra time and give this a proper ending but it's just not going to happen...
+
+Special thanks to Jessie for the last minute playtest and feedback. <3
+-------------------------------------------------
+Wayne's Notes:
+
+E-Lab-orate is UrbaNebula's entry for the 35th map competition over at the The Whole Half-Life community website.
+The theme for this competition was 'Vanilla Half-Life', despite the well made level it did not got a high place for beign 'too slick'.
+-------------------------------------------------
+Credits:
+
+Outerbeast for the 'PlayerPickup Individual' script
+
+Garompa for the keycard model and sprite (and also the entity setup for it. but no one needs to know that. ;D )

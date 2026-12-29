@@ -1,0 +1,290 @@
+hlcsg v4.0-VL-SC 64-bit (Oct 30 2020)
+Zoner's Half-Life Compilation Tools -- Custom build for Sven Co-op 
+Based on code modifications by Vluzacn (VL)
+Based on code modifications by Sean "Zoner" Cavanaugh (4.0)
+Based on Valve's version, modified with permission.
+Submit detailed bug reports to http://forums.svencoop.com
+-----  BEGIN  hlcsg -----
+Command line: D:\archivos\STEAMA~1\common\SVENCO~2\mapping\COMPIL~1\SC-CSG~2.EXE "D:\archivos\steamapps\common\Sven Co-op\svencoop_addon\maps\Etherlab_V1" 
+Arguments: "D:\archivos\steamapps\common\Sven Co-op\svencoop_addon\maps\Etherlab_V1" 
+Entering D:\archivos\steamapps\common\Sven Co-op\svencoop_addon\maps\Etherlab_V1.map
+
+-= Current hlcsg Settings =-
+Setting                        |  Map value            |  Default value        
+-------------------------------|-----------------------|-----------------------
+Verbose                         [                 off ] [                 off ]
+Log                             [                  on ] [                  on ]
+Developer mode                  [                   0 ] [                   0 ]
+Estimate times                  [                 off ] [                 off ]
+Statistics chart                [                 off ] [                 off ]
+CPU thread count                [                  12 ] [              Varies ]
+CPU process priority            [              Normal ] [              Normal ]
+Texture data memory limit       [            67108864 ] [            67108864 ]
+Lighting data memory limit      [            67108864 ] [            67108864 ]
+
+Entities only                   [                 off ] [                 off ]
+WAD textures                    [                  on ] [                  on ]
+Clipping hull generation        [                  on ] [                 off ]
+Clipping economy mode           [                 off ] [                 off ]
+Clipping hull type              [              Simple ] [              Simple ]
+Custom hull file                [                None ] [                None ]
+Sky brush clipping              [                  on ] [                  on ]
+Minimum surface area            [               0.000 ] [               0.000 ]
+Brush union threshold           [               0.000 ] [               0.000 ]
+NULL texture substitutions file [                None ] [                None ]
+WAD configuration file          [                None ] [                None ]
+WAD configuration name          [                None ] [                None ]
+WAD auto-detect                 [                 off ] [                  on ]
+Strip null texture faces        [                  on ] [                  on ]
+Strip trigger texture faces     [                  on ] [                  on ]
+Optimize engine light entities  [                  on ] [                  on ]
+Convert game_text ANSI to UTF-8 [                  on ] [                  on ]
+Scale the world                 [                None ] [                None ]
+
+
+Using mapfile wad configuration
+Wadinclude list :
+[zhlt.wad]
+
+CreateBrush:
+ (0.28 seconds)
+CSGBrush:
+ (2.49 seconds)
+
+added 55 additional animating textures.
+Including Wadfile: \archivos\steamapps\common\sven co-op\svencoop\zhlt.wad
+ - Contains 4 used textures, 0.85 percent of map (19 textures in wad)
+Using Wadfile: \archivos\steamapps\common\sven co-op\svencoop\decals.wad
+ - Contains 0 used textures, 0.00 percent of map (245 textures in wad)
+Using Wadfile: \archivos\steamapps\common\sven co-op\svencoop\halflife.wad
+ - Contains 464 used textures, 98.51 percent of map (3116 textures in wad)
+Using Wadfile: \archivos\steamapps\common\sven co-op\svencoop\liquids.wad
+ - Contains 1 used texture, 0.21 percent of map (32 textures in wad)
+Using Wadfile: \archivos\steamapps\common\sven co-op\svencoop\xeno.wad
+ - Contains 2 used textures, 0.42 percent of map (264 textures in wad)
+
+Wad files required to run the map: "decals.wad;halflife.wad;liquids.wad;xeno.wad;"
+Texture usage is at 4.46 mb (of 64.00 mb MAX)
+3.09 seconds elapsed
+
+-----   END   hlcsg -----
+
+
+
+hlbsp v4.0-VL-SC 64-bit (Oct 30 2020)
+Zoner's Half-Life Compilation Tools -- Custom build for Sven Co-op 
+Based on code modifications by Vluzacn (VL)
+Based on code modifications by Sean "Zoner" Cavanaugh (4.0)
+Based on Valve's version, modified with permission.
+Submit detailed bug reports to http://forums.svencoop.com
+-----  BEGIN  hlbsp -----
+Command line: D:\archivos\STEAMA~1\common\SVENCO~2\mapping\COMPIL~1\SC-BSP~2.EXE "D:\archivos\steamapps\common\Sven Co-op\svencoop_addon\maps\Etherlab_V1" 
+Arguments: "D:\archivos\steamapps\common\Sven Co-op\svencoop_addon\maps\Etherlab_V1" 
+
+-= Current hlbsp Settings =-
+Setting                        |  Map value            |  Default value        
+-------------------------------|-----------------------|-----------------------
+Verbose                         [                 off ] [                 off ]
+Log                             [                  on ] [                  on ]
+Developer mode                  [                   0 ] [                   0 ]
+Estimate times                  [                 off ] [                 off ]
+Statistics chart                [                 off ] [                 off ]
+CPU thread count                [                  12 ] [              Varies ]
+CPU process priority            [              Normal ] [              Normal ]
+Texture data memory limit       [            67108864 ] [            67108864 ]
+Lighting data memory limit      [            67108864 ] [            67108864 ]
+
+Leak only mode                  [                 off ] [                 off ]
+Face subdivide size             [                 528 ] [                 528 ]
+Maximum portal node size        [                1024 ] [                1024 ]
+Don't break edges on T-juncs?   [                 off ] [                 off ]
+Don't smooth brinks?            [                 off ] [                 off ]
+Don't process the clipping hull?[                 off ] [                 off ]
+Don't fill outside?             [                 off ] [                 off ]
+Don't fill empty spaces?        [                 off ] [                 off ]
+Don't optimize planes?          [                 off ] [                 off ]
+Don't optimize clip nodes?      [                 off ] [                 off ]
+Don't strip NULL textures?      [                 off ] [                 off ]
+Don't generate hull 2?          [                 off ] [                 off ]
+Show portal boundaries in PTS?  [                 off ] [                 off ]
+
+
+SolidBSP [hull 0] 500...1000...1500...2000...2500...3000...3500...4000...4500...5000...5500...6000...6163 (0.34 seconds)
+BSP generation successful, writing portal file 'D:\archivos\steamapps\common\Sven Co-op\svencoop_addon\maps\Etherlab_V1.prt'
+SolidBSP [hull 1] 500...1000...1500...2000...2500...3000...3500...4000...4500...5000...5500...5572 (0.35 seconds)
+SolidBSP [hull 2] 500...1000...1500...2000...2500...3000...3500...4000...4500...5000...5321 (0.33 seconds)
+SolidBSP [hull 3] 500...1000...1500...2000...2500...3000...3500...4000...4500...5000...5500...6000...6053 (0.38 seconds)
+Reduced 21942 clipnodes to 20514
+Reduced 3716 texinfos to 3208
+Reduced 471 texdatas to 462 (25176 bytes to 21444)
+Reduced 16064 planes to 6115
+FixBrinks:
+Increased 20514 clipnodes to 20673.
+3.66 seconds elapsed
+
+-----   END   hlbsp -----
+
+
+
+hlvis v4.0-VL-SC 64-bit (Oct 30 2020)
+Zoner's Half-Life Compilation Tools -- Custom build for Sven Co-op 
+Based on code modifications by Vluzacn (VL)
+Based on code modifications by Sean "Zoner" Cavanaugh (4.0)
+Based on Valve's version, modified with permission.
+Submit detailed bug reports to http://forums.svencoop.com
+-----  BEGIN  hlvis -----
+Command line: D:\archivos\STEAMA~1\common\SVENCO~2\mapping\COMPIL~1\SC-VIS~2.EXE "D:\archivos\steamapps\common\Sven Co-op\svencoop_addon\maps\Etherlab_V1" 
+Arguments: "D:\archivos\steamapps\common\Sven Co-op\svencoop_addon\maps\Etherlab_V1" 
+ 824 portalleafs
+2088 numportals
+
+-= Current hlvis Settings =-
+Setting                        |  Map value            |  Default value        
+-------------------------------|-----------------------|-----------------------
+Verbose                         [                 off ] [                 off ]
+Log                             [                  on ] [                  on ]
+Developer mode                  [                   0 ] [                   0 ]
+Estimate times                  [                 off ] [                 off ]
+Statistics chart                [                 off ] [                 off ]
+CPU thread count                [                  12 ] [              Varies ]
+CPU process priority            [              Normal ] [              Normal ]
+Texture data memory limit       [            67108864 ] [            67108864 ]
+Lighting data memory limit      [            67108864 ] [            67108864 ]
+
+Fast mode                       [                 off ] [                 off ]
+Full mode                       [                 off ] [                 off ]
+
+
+BasePortalVis:
+ (0.03 seconds)
+LeafThread:
+ (0.25 seconds)
+average leafs visible: 68
+g_visdatasize:45973  compressed from 84872
+0.31 seconds elapsed
+
+-----   END   hlvis -----
+
+
+
+hlrad v4.0-VL-SC 64-bit (Oct 30 2020)
+Zoner's Half-Life Compilation Tools -- Custom build for Sven Co-op 
+Based on code modifications by Vluzacn (VL)
+Based on code modifications by Sean "Zoner" Cavanaugh (4.0)
+Based on Valve's version, modified with permission.
+Submit detailed bug reports to http://forums.svencoop.com
+-----  BEGIN  hlrad -----
+Command line: D:\archivos\STEAMA~1\common\SVENCO~2\mapping\COMPIL~1\SC-RAD~2.EXE "D:\archivos\steamapps\common\Sven Co-op\svencoop_addon\maps\Etherlab_V1" 
+Arguments: "D:\archivos\steamapps\common\Sven Co-op\svencoop_addon\maps\Etherlab_V1" 
+
+-= Current hlrad Settings =-
+Setting                        |  Map value            |  Default value        
+-------------------------------|-----------------------|-----------------------
+Verbose                         [                 off ] [                 off ]
+Log                             [                  on ] [                  on ]
+Developer mode                  [                   0 ] [                   0 ]
+Estimate times                  [                 off ] [                 off ]
+Statistics chart                [                 off ] [                 off ]
+CPU thread count                [                  12 ] [              Varies ]
+CPU process priority            [              Normal ] [              Normal ]
+Texture data memory limit       [            67108864 ] [            67108864 ]
+Lighting data memory limit      [            67108864 ] [            67108864 ]
+
+Fast mode                       [                 off ] [                 off ]
+Extra mode                      [                 off ] [                 off ]
+Visibility matrix               [              Sparse ] [              Sparse ]
+Bounces                         [                   8 ] [                   8 ]
+Ambient world light (R G B)     [   0.000 0.000 0.000 ] [   0.000 0.000 0.000 ]
+Light clipping threshold        [             188.000 ] [             188.000 ]
+Circus mode?                    [                 off ] [                 off ]
+Disable sunlight spread angles? [                 off ] [                 off ]
+Disable opaque light flags?     [                 off ] [                 off ]
+Smoothing t.hold for blending   [              50.000 ] [              50.000 ]
+Smoothing t.hold diff textures  [                 N/A ] [                 N/A ]
+Patch size for normal textures  [              64.000 ] [              64.000 ]
+Patch size for t-light faces    [              32.000 ] [              32.000 ]
+Scale patches with texture?     [                  on ] [                  on ]
+Patch subdividing?              [                  on ] [                  on ]
+Lighting threshold before black [               0.010 ] [               0.010 ]
+Direct lighting threshold       [              10.000 ] [              10.000 ]
+Direct lighting scale           [               1.000 ] [               1.000 ]
+Disable interpolation?          [                 off ] [                 off ]
+Global fade                     [               1.000 ] [               1.000 ]
+Global gap distance for t-light [               0.000 ] [               0.000 ]
+Global light scale (R G B)      [   2.000 2.000 2.000 ] [   2.000 2.000 2.000 ]
+Global gamma (R G B)            [   0.550 0.550 0.550 ] [   0.550 0.550 0.550 ]
+Ambient sunlight shade contrib. [               1.000 ] [               1.000 ]
+Disable sky light being global? [                 off ] [                 off ]
+Use incremental transfer list?  [                 off ] [                 off ]
+Dump light patches?             [                 off ] [                 off ]
+Colour jitter (R G B)           [         0.0 0.0 0.0 ] [         0.0 0.0 0.0 ]
+Monochromatic jitter (R G B)    [         0.0 0.0 0.0 ] [         0.0 0.0 0.0 ]
+Custom shadows with bounces?    [                 off ] [                 off ]
+Enable RBG transfers?           [                 off ] [                 off ]
+Minimum final light             [                   0 ] [                   0 ]
+Compress transfers?             [               16bit ] [               16bit ]
+Compress RGB transfers?         [               32bit ] [               32bit ]
+Smooth skylight?                [                  on ] [                  on ]
+Thickness of translucent faces  [               2.000 ] [               2.000 ]
+Remove black around opaques?    [                  on ] [                  on ]
+Don't load textures?            [                 off ] [                 off ]
+Reflection gamma                [               1.760 ] [               1.760 ]
+Reflection scale                [               0.700 ] [               0.700 ]
+Blur size                       [               1.500 ] [               1.500 ]
+Don't fix pointy t-lights?      [                 off ] [                 off ]
+Don't fix wall bleeding?        [                 off ] [                 off ]
+
+
+Load Textures:
+Using Wadfile: D:\archivos\steamapps\common\Sven Co-op\svencoop_addon\maps\Etherlab_V1.wa_
+462 textures referenced
+Reading texlights from 'D:\archivos\STEAMA~1\common\SVENCO~2\mapping\COMPIL~1\lights.rad'
+Reading texlights from info_texlights map entity
+0 opaque models
+0 opaque faces
+11266 faces
+Create Patches : 43349 base patches
+659376 square feet [94950216.00 square inches]
+2193 direct lights and 16386 fast direct lights
+1 light styles
+
+FindFacePositions:
+ (1.57 seconds)
+BuildFacelights:
+ (22.08 seconds)
+BuildVisLeafs:
+ (4.29 seconds)
+visibility matrix   :  14.5 megs
+MakeScales:
+ (8.53 seconds)
+Transfer Lists :    28912543 :    28.91M transfers
+       Indices :    22503036 :    21.46M bytes
+          Data :    57947294 :    55.26M bytes
+Bounce 1 GatherLight:
+ (0.13 seconds)
+Bounce 2 GatherLight:
+ (0.13 seconds)
+Bounce 3 GatherLight:
+ (0.13 seconds)
+Bounce 4 GatherLight:
+ (0.13 seconds)
+Bounce 5 GatherLight:
+ (0.13 seconds)
+Bounce 6 GatherLight:
+ (0.13 seconds)
+Bounce 7 GatherLight:
+ (0.13 seconds)
+Bounce 8 GatherLight:
+ (0.13 seconds)
+CreateTriangulations:
+ (0.11 seconds)
+AddPatchLights:
+ (2.43 seconds)
+FinalLightFace:
+ (0.02 seconds)
+41.76 seconds elapsed
+
+-----   END   hlrad -----
+
+
+

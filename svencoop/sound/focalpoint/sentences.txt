@@ -1,0 +1,55 @@
+//CUSTOM
+FG_NOHOSTILES fgrunt/nohostiles
+FG_ALLCLEAR fgrunt/allclear
+FG_NOMOVEMENT fgrunt/nomovement
+FG_BADFEEL focalpoint/fgrunt/sensbad
+FG_AAHH fgrunt/pain1
+FG_BRIGHT_LIGHT focalpoint/fgrunt/bright_light
+FG_PULLOUT focalpoint/fgrunt/low_pull_out
+FG_INTRO_BR focalpoint/fgrunt/briefing_drill
+
+BA_FREEZE barney/ba_attack1
+BA_HEEEY barney/c1a4_ba_octo3
+BA_EAT barney/c1a4_ba_octo4
+BA_CRAZY barney/ba_crazy
+BA_DIESUCKER barney/diebloodsucker
+BA_HEYEATTHIS barney/c1a4_ba_octo4
+
+OT_INSURANCE otis/insurance
+OT_DIEDIE otis/die
+
+SC_CANYOU focalpoint/scientist/s2_friend_can_you
+SC_MUCHBETTER focalpoint/scientist/s3_much_better
+SC_LOOKMACHINE focalpoint/scientist/s4_look_machine
+SC_THEORY focalpoint/scientist/s4a_solution
+SC_MAKEWORK focalpoint/scientist/s5_make_working 
+SC_NOTHING focalpoint/scientist/s6_nothing_happens
+SC_SEEMWORK focalpoint/scientist/s7_seem_work
+SC_ROTORSTRY1 focalpoint/scientist/s8_rotors_try1
+SC_ITWORKS focalpoint/scientist/s9_it_works
+SC_RELAISBROKEN focalpoint/scientist/s10_relais_malfunc
+SC_PREDICTED focalpoint/scientist/s11_predicted
+SC_TELLCODES focalpoint/scientist/s12_tell_service_code
+SC_CHANGED_RE focalpoint/scientist/s13_changed_happy
+SC_ROTORSTRY2 focalpoint/scientist/s14_rotors!
+SC_STABLE focalpoint/scientist/s15_stable_so_far
+SC_ORBITERS focalpoint/scientist/s16_orbiters
+SC_STAGEONE focalpoint/scientist/s17_stage_one
+SC_PARAMETERS focalpoint/scientist/s18_normal_parameters
+SC_STAGETWO focalpoint/scientist/s19_stage_two
+SC_GOTOSURFACE focalpoint/scientist/s20_go_surface
+SC_GOTOLABS focalpoint/scientist/s5_go_to_labs
+SC_PUTSAMPLE focalpoint/scientist/s6_put_sample
+SC_INSERTSAMPLE focalpoint/scientist/s20_insert_sample
+SC_CAUGHING focalpoint/scientist/caughing
+SC_DIEING focalpoint/scientist/friend_death_speech
+SC_CONSPIRACY focalpoint/scientist/conspiracy
+SC_CONSPIRACY2 focalpoint/scientist/conspiracy2
+SC_DETACHED focalpoint/scientist/detached
+SC_TEALATER focalpoint/scientist/ficken
+SC_SOUNDSGOOD focalpoint/scientist/soundsgood
+SC_HELLO6 focalpoint/scientist/hellocustom
+SC_SCREAM20 scientist/scream20
+
+
+ELV (p130) buzwarn buzwarn. (p98 e95) warning. the elevator is move up
