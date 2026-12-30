@@ -1,0 +1,2 @@
+"weapons/pl_gun1.wav" "takedeppo/50cal_fire.wav"
+"weapons/pl_gun2.wav" "takedeppo/50cal_fire.wav"

@@ -1,0 +1,63 @@
+cs_galleon-f made by PhantomLord, ported to Sven Co-op by kmkz. V4.1
+
+1. Description
+2. Important Notes 
+3. Changes made from the original mod
+4. Known issues
+5. Bug reporting
+6. Download site
+7. Supported external plugins and scripts
+8. Credits
+
+-------------------------------------------------------------------------------------
+ 
+1. Why/description
+This is a port/conversion of counter-strike map cs-galleon-f. I used to play with my 
+brother in cs against bots and was fun so years later i decided to make a conversion 
+to SC for my server.
+
+-------------------------------------------------------------------------------------
+
+2. Important Notes 
+(empty)
+
+-------------------------------------------------------------------------------------
+
+3. Changes made from the original map
+Added items, weapons, ammo.
+Added npcs. Defeat them to win. 
+
+-------------------------------------------------------------------------------------
+
+4. Known issues 
+(empty)
+
+-------------------------------------------------------------------------------------
+
+5. Bug Reporting
+
+It would help me if you find a problem and you report it to me but please check you
+are reporting a REAL problem. 
+
+------------------------------------------------------------------------------------
+
+6. Download site
+
+https://github.com/kmkz272/
+
+------------------------------------------------------------------------------------
+
+7. Supported external plugins and scripts
+
+I do not support survival mode, i am not interested. Over the years there have been 
+many signs from the devs that they are not willing to give proper maintenance to this feature. 
+
+------------------------------------------------------------------------------------
+
+8. Credits
+- Map and some textures by PhantomLord (metal-militia@gmx.net).
+- Port to Sven Co-op by kmkz.
+- Testing: Giegue
+- Most of the textures and the sky were taken from kingpinFour textures were taken from 
+Cid´s dewood.wad
+

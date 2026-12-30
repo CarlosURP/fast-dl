@@ -1,0 +1,13 @@
+Half-Life Point Blank - Stackdeath Complex
+By Naufal Riza (Spazitron)
+----------------------------------------------
+Original release date: December 7, 2012
+Sven Co-op conversion and edit by Wayne (2022)
+----------------------------------------------
+Credits:
+
+'Replace Weapon Sprites' script by Outerbeast
+
+Weapon models were originally taken form the CSPB Project.
+
+Other assets used from the base Sven Co-op directory belongs to their respective owners.

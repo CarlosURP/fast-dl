@@ -1,0 +1,4 @@
+Minor changes:
+
+Fix incorrect script files location.
+

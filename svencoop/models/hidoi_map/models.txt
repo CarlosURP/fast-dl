@@ -1,0 +1,1 @@
+"models/w_medkit.mdl" "models/hidoi_map/iichiko.mdl"

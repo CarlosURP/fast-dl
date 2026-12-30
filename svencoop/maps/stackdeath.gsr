@@ -1,0 +1,13 @@
+// Knife
+"weapons/cbe/cbe_hit1.wav" "hlpbstackdeath/cbar_hit1.wav"
+"weapons/cbe/cbe_hit2.wav" "hlpbstackdeath/cbar_hit2.wav"
+"weapons/cbe/cbe_miss1.wav" "hlpbstackdeath/cbar_miss1.wav"
+"weapons/cbe/cbe_miss2.wav" "hlpbstackdeath/cbar_miss1.wav"
+"weapons/cbar_miss1.wav" "hlpbstackdeath/cbar_miss1.wav"
+"weapons/cbar_hitbod1.wav" "hlpbstackdeath/cbar_hitbod1.wav"
+"weapons/cbar_hitbod2.wav" "hlpbstackdeath/cbar_hitbod2.wav"
+"weapons/cbar_hitbod3.wav" "hlpbstackdeath/cbar_hitbod3.wav"
+"weapons/cbar_hit1.wav" "hlpbstackdeath/cbar_hit1.wav"
+"weapons/cbar_hit2.wav" "hlpbstackdeath/cbar_hit2.wav"
+
+"items/suitchargeok1.wav" "vox/_comma.wav"

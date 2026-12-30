@@ -1,0 +1,32 @@
+Intro:
+
+Map made by Hezus. This map is made for the Halflife Mod : SvenCo-op. Unlike to my other
+maps sc_tomb is almost puzzles only. You don`t need 2 players to complete this map. Tho the
+maps puzzles are quite difficult, there is always a little clue to the solution somewhere in
+the map. I understand players can get desperate because they can`t solve a puzzle, but thats
+no reason to cheat. Cheating ruins the gameplay and feeling on a puzzle-based map.
+ 
+I hope you have fun with Hezus` Tomb !
+
+
+Some other information:
+Map name : Hezus Tomb (sc_tomb)
+Building time : About 3 days of work.
+Finished : 18-05-2002
+Editor used : Valve Hammer Editor 3.4
+Custom Sounds : No
+Custom Wads   : Yes, MegaAvatar.wad (The avatars of SC forum Regulars)
+Custom Models : No
+
+Credits/Tnx`s to:
+-The Sven Co-op Team for making this great Mod !
+-Valve for making VHE 3.4
+-Valve-erc and Vladitude for tutorials on mapping
+-All Forum Regulars for giving me feedbacks and opinions.
+-All Music-artists that are in my MP3 list for support of music during mapping. ;) 
+
+Links:
+Sven Co-op : www.svencoop.com
+Sven Co-op Forums : www.svencoop.com/forums
+Hezus Mapping : www.hezussvencoop.5u.com
+Creeps Sven Co-op : www.creepsworld.com/svencoop
